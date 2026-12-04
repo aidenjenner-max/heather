@@ -1,0 +1,87 @@
+name: TestFlight upload
+# Builds a signed Heather app on a GitHub Mac and uploads it to App Store Connect / TestFlight.
+# Run it from the Actions tab ("Run workflow") or by pushing a tag named testflight-<anything>.
+#
+# One-time setup (repo Settings -> Secrets and variables -> Actions -> New repository secret):
+#   ASC_KEY_ID     the App Store Connect API key's Key ID
+#   ASC_ISSUER_ID  the Issuer ID shown above the keys list
+#   ASC_KEY_P8     the full text of the downloaded AuthKey_XXXX.p8 file (including the BEGIN/END lines)
+# The key needs the Admin role so the Mac can create the distribution certificate for us.
+# The Team ID comes from DEVELOPMENT_TEAM in ios/Heather.xcodeproj.
+on:
+  workflow_dispatch:
+  push:
+    tags: ['testflight-*']
+permissions:
+  contents: read
+concurrency:
+  group: testflight
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      KEY_ID: ${{ secrets.ASC_KEY_ID }}
+      ISSUER_ID: ${{ secrets.ASC_ISSUER_ID }}
+      BUILD_NUMBER: ${{ github.run_number }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check the setup
+        env:
+          KEY_P8: ${{ secrets.ASC_KEY_P8 }}
+        run: |
+          TEAM=$(grep -m1 -o 'DEVELOPMENT_TEAM = [A-Z0-9]*;' ios/Heather.xcodeproj/project.pbxproj | sed 's/.*= //; s/;//')
+          missing=""
+          [ -n "$TEAM" ] || missing="$missing Team-ID-in-Xcode-project"
+          [ -n "$KEY_ID" ] || missing="$missing ASC_KEY_ID"
+          [ -n "$ISSUER_ID" ] || missing="$missing ASC_ISSUER_ID"
+          [ -n "$KEY_P8" ] || missing="$missing ASC_KEY_P8"
+          if [ -n "$missing" ]; then echo "::error::Not set up yet, missing:$missing"; exit 1; fi
+          echo "TEAM_ID=$TEAM" >> "$GITHUB_ENV"
+          mkdir -p "$HOME/private_keys"
+          printf '%s\n' "$KEY_P8" > "$HOME/private_keys/AuthKey_$KEY_ID.p8"
+          chmod 600 "$HOME/private_keys/AuthKey_$KEY_ID.p8"
+          xcodebuild -version
+      - name: Build and sign (archive)
+        run: |
+          set -o pipefail
+          xcodebuild -project ios/Heather.xcodeproj -scheme Heather -configuration Release \
+            -destination 'generic/platform=iOS' -archivePath build/Heather.xcarchive archive \
+            -allowProvisioningUpdates \
+            -authenticationKeyPath "$HOME/private_keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
+            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            2>&1 | tee archive.log | grep -E "error:|warning: .*(sign|provision)|ARCHIVE (SUCCEEDED|FAILED)" | head -100
+      - name: Upload to TestFlight
+        run: |
+          set -o pipefail
+          cat > ExportOptions.plist <<PLIST
+          <?xml version="1.0" encoding="UTF-8"?>
+          <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+          <plist version="1.0"><dict>
+            <key>method</key><string>app-store-connect</string>
+            <key>destination</key><string>upload</string>
+            <key>teamID</key><string>$TEAM_ID</string>
+            <key>signingStyle</key><string>automatic</string>
+            <key>uploadSymbols</key><true/>
+            <key>manageAppVersionAndBuildNumber</key><false/>
+          </dict></plist>
+          PLIST
+          xcodebuild -exportArchive -archivePath build/Heather.xcarchive -exportOptionsPlist ExportOptions.plist \
+            -exportPath build/export -allowProvisioningUpdates \
+            -authenticationKeyPath "$HOME/private_keys/AuthKey_$KEY_ID.p8" \
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" 2>&1 | tee export.log | tail -40
+          echo "Uploaded build 1.0 ($BUILD_NUMBER). It shows up in App Store Connect -> TestFlight after Apple finishes processing (usually 10-30 minutes)."
+      - name: Save logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: testflight-logs
+          path: |
+            archive.log
+            export.log
+          if-no-files-found: ignore
+      - name: Remove the API key
+        if: always()
+        run: rm -rf "$HOME/private_keys"

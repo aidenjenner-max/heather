@@ -15,7 +15,7 @@ Needs Xcode 16 or newer (Xcode 26 recommended; App Store uploads need the curren
 
 1. Open `ios/Heather.xcodeproj` in Xcode.
 2. Click the **Heather** project → **Heather** target → **Signing & Capabilities** → choose your **Team** (needs the Apple Developer Program, $99 US/year, to put it on the App Store; a free Apple ID works for running on your own phone).
-3. If Xcode says the bundle ID is taken, change `com.aidenjenner.heather` to something unique.
+3. If Xcode says the bundle ID is taken, change `com.jennermediagroup.heather` to something unique.
 4. Pick an iPhone simulator (or your phone) and press **Run** (⌘R).
 
 ## After changing the web app
@@ -32,7 +32,7 @@ Once you have your Apple **Team ID** (developer.apple.com → Membership), the w
 `https://heather-delta.vercel.app/.well-known/apple-app-site-association`:
 
 ```json
-{ "applinks": { "details": [ { "appIDs": ["TEAMID.com.aidenjenner.heather"], "components": [ { "?": { "join": "?*" } } ] } ] } }
+{ "applinks": { "details": [ { "appIDs": ["TEAMID.com.jennermediagroup.heather"], "components": [ { "?": { "join": "?*" } } ] } ] } }
 ```
 Ask Claude to add it with your Team ID (it also needs a `Content-Type: application/json` header in `vercel.json`).
 

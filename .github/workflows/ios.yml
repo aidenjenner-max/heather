@@ -40,7 +40,7 @@ jobs:
             DEV=$(xcrun simctl create "Heather-$KIND" "$TYPE" "$RT")
             xcrun simctl boot "$DEV"; xcrun simctl bootstatus "$DEV" -b
             xcrun simctl install "$DEV" "$APP"
-            xcrun simctl launch "$DEV" com.aidenjenner.heather | tee "ci/launch-$KIND.txt"
+            xcrun simctl launch "$DEV" com.jennermediagroup.heather | tee "ci/launch-$KIND.txt"
             sleep 16; xcrun simctl io "$DEV" screenshot "ci/$KIND.png"
             xcrun simctl spawn "$DEV" log show --last 2m --predicate 'process == "Heather"' --style compact > "ci/app-log-$KIND.txt" 2>&1 || true
             echo "$KIND: $TYPE / $RT" >> ci/device.txt
