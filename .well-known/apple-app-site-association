@@ -2,10 +2,16 @@
   "applinks": {
     "details": [
       {
-        "appIDs": ["B6A673C8HM.com.jennermediagroup.heather"],
+        "appIDs": [
+          "B6A673C8HM.com.jennermediagroup.heather"
+        ],
         "components": [
-          { "?": { "join": "?*" }, "comment": "Family circle invite links" },
-          { "?": { "pass": "?*" }, "comment": "Family pass links" }
+          {
+            "?": {
+              "join": "?*"
+            },
+            "comment": "Family circle invite links"
+          }
         ]
       }
     ]
