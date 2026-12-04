@@ -32,7 +32,7 @@ Once you have your Apple **Team ID** (developer.apple.com → Membership), the w
 `https://heather-delta.vercel.app/.well-known/apple-app-site-association`:
 
 ```json
-{ "applinks": { "details": [ { "appIDs": ["TEAMID.com.jennermediagroup.heather"], "components": [ { "?": { "join": "?*" } } ] } ] } }
+{ "applinks": { "details": [ { "appIDs": ["B6A673C8HM.com.jennermediagroup.heather"], "components": [ { "?": { "join": "?*" } } ] } ] } }
 ```
 Ask Claude to add it with your Team ID (it also needs a `Content-Type: application/json` header in `vercel.json`).
 
