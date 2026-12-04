@@ -44,35 +44,50 @@ jobs:
           printf '%s\n' "$KEY_P8" > "$HOME/private_keys/AuthKey_$KEY_ID.p8"
           chmod 600 "$HOME/private_keys/AuthKey_$KEY_ID.p8"
           xcodebuild -version
-      - name: Build and sign (archive)
+      - name: Build (archive)
+        # Built with a local signature only (keeps the entitlements); Apple's cloud signing gives it the
+        # real App Store signature in the next step. This avoids needing a registered device on the account.
         run: |
           set -o pipefail
           xcodebuild -project ios/Heather.xcodeproj -scheme Heather -configuration Release \
             -destination 'generic/platform=iOS' -archivePath build/Heather.xcarchive archive \
-            -allowProvisioningUpdates \
-            -authenticationKeyPath "$HOME/private_keys/AuthKey_$KEY_ID.p8" \
-            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" \
-            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Automatic CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
-            2>&1 | tee archive.log | grep -E "error:|warning: .*(sign|provision)|ARCHIVE (SUCCEEDED|FAILED)" | head -100
-      - name: Upload to TestFlight
+            DEVELOPMENT_TEAM="$TEAM_ID" CODE_SIGN_STYLE=Manual CODE_SIGN_IDENTITY=- PROVISIONING_PROFILE_SPECIFIER= \
+            CODE_SIGNING_REQUIRED=NO AD_HOC_CODE_SIGNING_ALLOWED=YES CURRENT_PROJECT_VERSION="$BUILD_NUMBER" \
+            2>&1 | tee archive.log | grep -E "error:|ARCHIVE (SUCCEEDED|FAILED)" | head -100
+          echo "--- entitlements in the archive:"
+          codesign -d --entitlements :- build/Heather.xcarchive/Products/Applications/Heather.app 2>&1 | tee -a archive.log | head -40
+      - name: Sign for the App Store and check it
         run: |
           set -o pipefail
-          cat > ExportOptions.plist <<PLIST
+          write_opts() {
+          cat > "$2" <<PLIST
           <?xml version="1.0" encoding="UTF-8"?>
           <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
           <plist version="1.0"><dict>
             <key>method</key><string>app-store-connect</string>
-            <key>destination</key><string>upload</string>
+            <key>destination</key><string>$1</string>
             <key>teamID</key><string>$TEAM_ID</string>
             <key>signingStyle</key><string>automatic</string>
             <key>uploadSymbols</key><true/>
             <key>manageAppVersionAndBuildNumber</key><false/>
           </dict></plist>
           PLIST
-          xcodebuild -exportArchive -archivePath build/Heather.xcarchive -exportOptionsPlist ExportOptions.plist \
-            -exportPath build/export -allowProvisioningUpdates \
+          }
+          write_opts export ExportLocal.plist
+          write_opts upload ExportUpload.plist
+          AUTH=(-allowProvisioningUpdates -authenticationKeyPath "$HOME/private_keys/AuthKey_$KEY_ID.p8" -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID")
+          xcodebuild -exportArchive -archivePath build/Heather.xcarchive -exportOptionsPlist ExportLocal.plist -exportPath build/export "${AUTH[@]}" 2>&1 | tee export.log | tail -30
+          cd build/export && unzip -q -o Heather.ipa && cd -
+          echo "--- signed app:"; codesign -dvv build/export/Payload/Heather.app 2>&1 | grep -E "Authority|TeamIdentifier" | tee -a export.log
+          echo "--- entitlements:"; codesign -d --entitlements :- build/export/Payload/Heather.app 2>&1 | tee -a export.log
+          codesign -d --entitlements :- build/export/Payload/Heather.app 2>&1 | grep -q "applinks:heather-delta.vercel.app" || { echo "::error::Invite links (associated domains) missing from the signed app"; exit 1; }
+                - name: Upload to TestFlight
+        run: |
+          set -o pipefail
+          xcodebuild -exportArchive -archivePath build/Heather.xcarchive -exportOptionsPlist ExportUpload.plist \
+            -exportPath build/upload -allowProvisioningUpdates \
             -authenticationKeyPath "$HOME/private_keys/AuthKey_$KEY_ID.p8" \
-            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" 2>&1 | tee export.log | tail -40
+            -authenticationKeyID "$KEY_ID" -authenticationKeyIssuerID "$ISSUER_ID" 2>&1 | tee upload.log | tail -40
           echo "Uploaded build 1.0 ($BUILD_NUMBER). It shows up in App Store Connect -> TestFlight after Apple finishes processing (usually 10-30 minutes)."
       - name: Save logs
         if: always()
@@ -82,6 +97,7 @@ jobs:
           path: |
             archive.log
             export.log
+            upload.log
           if-no-files-found: ignore
       - name: Remove the API key
         if: always()
