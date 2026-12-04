@@ -1,0 +1,577 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-04 17:35:12.159 Df Heather[14708:bca7] [com.apple.xpc:connection] [0x105315e00] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-04 17:35:12.160 Df Heather[14708:bc9d] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-04 17:35:12.162 Df Heather[14708:bcaa] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-04 17:35:12.163 Df Heather[14708:bcaa] [com.apple.xpc:connection] [0x10531b160] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:12.170 A  Heather[14708:bca8] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-04 17:35:12.173 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-04 17:35:12.173 Df Heather[14708:bc9d] [com.apple.runningboard:connection] Initializing connection
+2026-12-04 17:35:12.174 Df Heather[14708:bc9d] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-04 17:35:12.174 Df Heather[14708:bc9d] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-04 17:35:12.174 Df Heather[14708:bc9d] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-04 17:35:12.175 Df Heather[14708:bc9d] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-04 17:35:12.175 Df Heather[14708:bcac] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-04 17:35:12.175 Df Heather[14708:bcac] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-04 17:35:12.175 Df Heather[14708:bcac] [com.apple.xpc:connection] [0x10594c280] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-04 17:35:12.176 Df Heather[14708:bc9d] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x105918740; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-04 17:35:12.176 Df Heather[14708:bc9d] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x1058f8b40 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-04 17:35:12.177 Df Heather[14708:bc9d] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x1058f8b40 com.apple.frontboard.systemappservices> sent handshake
+2026-12-04 17:35:12.177 Df Heather[14708:bc9d] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x105918be0>
+2026-12-04 17:35:12.179 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-04 17:35:12.180 Df Heather[14708:bca7] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-04 17:35:12.180 Df Heather[14708:bca7] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-04 17:35:12.180 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-04 17:35:12.180 Df Heather[14708:bca7] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x105994230>
+2026-12-04 17:35:12.180 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-04 17:35:12.181 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-04 17:35:12.181 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-04 17:35:12.182 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-04 17:35:12.182 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-04 17:35:12.182 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-04 17:35:12.183 Df Heather[14708:bcac] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-04 17:35:12.183 Df Heather[14708:bcac] [com.apple.runningboard:connection] Identity resolved as app<com.jennermediagroup.heather((null))>
+2026-12-04 17:35:12.183 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-04 17:35:12.184 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-04 17:35:12.184 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-04 17:35:12.184 Df Heather[14708:bca7] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x105994230>
+2026-12-04 17:35:12.184 Df Heather[14708:bca7] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x1058aeb00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 723 (elapsed = 0).
+2026-12-04 17:35:12.184 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-04 17:35:12.184 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-04 17:35:12.185 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-04 17:35:12.186 A  Heather[14708:bcac] (RunningBoardServices) didChangeInheritances
+2026-12-04 17:35:12.186 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-04 17:35:12.187 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-04 17:35:12.188 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-04 17:35:12.188 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-04 17:35:12.189 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-04 17:35:12.189 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-04 17:35:12.190 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-04 17:35:12.191 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-04 17:35:12.191 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-04 17:35:12.191 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-04 17:35:12.191 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-04 17:35:12.192 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-04 17:35:12.192 Df Heather[14708:bcaa] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-04 17:35:12.194 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-04 17:35:12.195 Df Heather[14708:bca7] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-04 17:35:12.201 Df Heather[14708:bc9d] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10594c500> for initial
+2026-12-04 17:35:12.202 Df Heather[14708:bc9d] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x10594c500> for CADisplay KVO
+2026-12-04 17:35:12.203 Df Heather[14708:bc9d] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-04 17:35:12.204 Df Heather[14708:bc9d] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-04 17:35:12.213 Df Heather[14708:bc9d] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-04 17:35:12.214 Df Heather[14708:bc9d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-04 17:35:12.214 Df Heather[14708:bc9d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-04 17:35:12.214 Df Heather[14708:bc9d] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-04 17:35:12.215 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1024 -> 3072; animating application lifecycle event: 0
+2026-12-04 17:35:12.216 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3072 -> 2048; animating application lifecycle event: 0
+2026-12-04 17:35:12.217 Df Heather[14708:bc9d] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-04 17:35:12.218 Df Heather[14708:bc9d] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-04 17:35:12.218 Df Heather[14708:bc9d] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-04 17:35:12.227 Df Heather[14708:bc9d] [com.apple.app_launch_measurement:ApplicationLaunch] alm_acquire_pageins_recording_assertion: acquired pageins recording assertion!
+2026-12-04 17:35:12.448 Df Heather[14708:bc9d] (WebKit) 0x105323808 - WebsiteDataStore::WebsiteDataStore sessionID=1 identifier=null
+2026-12-04 17:35:12.521 A  Heather[14708:bc9d] (TCC) TCCAccessRequest() IPC
+2026-12-04 17:35:12.521 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594cb40] activating connection: mach=true listener=false peer=false name=com.apple.tccd
+2026-12-04 17:35:12.561 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594cb40] invalidated after the last release of the connection object
+2026-12-04 17:35:12.564 A  Heather[14708:bc9d] (TCC) TCCAccessRequest() IPC
+2026-12-04 17:35:12.564 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594cf00] activating connection: mach=true listener=false peer=false name=com.apple.tccd
+2026-12-04 17:35:12.585 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594cf00] invalidated after the last release of the connection object
+2026-12-04 17:35:12.717 A  Heather[14708:bcad] (libsystem_containermanager.dylib) container_system_group_path_for_identifier
+2026-12-04 17:35:12.717 Df Heather[14708:bcad] [com.apple.containermanager:xpc] Requesting container lookup; class = 13, identifier = (null), group_identifier = systemgroup.com.apple.configurationprofiles, create = 1, temp = 0, euid = 501, uid = 501
+2026-12-04 17:35:12.719 A  Heather[14708:bcad] (libsystem_containermanager.dylib) container_query_t
+2026-12-04 17:35:12.719 Df Heather[14708:bcad] [com.apple.containermanager:xpc] Query; euid = 501, uid = 501, class = 13, identifier = [(null)](0), flags = 900000003
+2026-12-04 17:35:12.879 Df Heather[14708:bcad] [com.apple.containermanager:unspecified] _container_query_get_result_at_index: success
+2026-12-04 17:35:12.879 Df Heather[14708:bc9d] (WebKit) 0x1110ac0e0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled because process swap on navigation is disabled
+2026-12-04 17:35:12.887 A  Heather[14708:bcad] (libsystem_containermanager.dylib) container_copy_object
+2026-12-04 17:35:12.906 Df Heather[14708:bcad] [com.apple.containermanager:unspecified] container_system_group_path_for_identifier: success
+2026-12-04 17:35:12.909 Df Heather[14708:bcad] [com.apple.ManagedConfiguration:MC] Got system group container path from MCM for systemgroup.com.apple.configurationprofiles: /Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Shared/SystemGroup/systemgroup.com.apple.configurationprofiles
+2026-12-04 17:35:12.947 Df Heather[14708:bc9d] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-04 17:35:13.028 Df Heather[14708:bca5] [com.apple.xpc:connection] [0x10594d180] activating connection: mach=true listener=false peer=false name=com.apple.webprivacyd
+2026-12-04 17:35:13.055 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x10531b408 - PageConfiguration::delaysWebProcessLaunchUntilFirstLoad() -> false because of associated processPool value
+2026-12-04 17:35:13.055 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x10599c008 - WebProcessPool::createWebPage: Not delaying WebProcess launch
+2026-12-04 17:35:13.056 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x1110c80c0 - [PID=0] WebProcessProxy::constructor:
+2026-12-04 17:35:13.083 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Bundle/Application/F809F068-7BBF-4241-BD0D-9AA2E753C414/Heather.app'
+2026-12-04 17:35:13.084 Df Heather[14708:bcad] [com.apple.xpc:connection] [0x10594d2c0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-04 17:35:13.133 Df Heather[14708:bc9d] [com.apple.avkit:AVKit] +[AVPictureInPicturePlatformAdapter isPictureInPictureSupported]_block_invoke isPictureInPictureSupported YES
+2026-12-04 17:35:13.148 Df Heather[14708:bc9d] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-04 17:35:13.149 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594df40] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-04 17:35:13.152 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/MediaKeys/v1'
+2026-12-04 17:35:13.153 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e00c0 - [PID=0, throttler=0x1110c8150] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-04 17:35:13.169 Df Heather[14708:bcac] [com.apple.xpc:connection] [0x10594e080] activating connection: mach=true listener=false peer=false name=com.apple.accessibility.mediaaccessibilityd
+2026-12-04 17:35:13.190 Df Heather[14708:bcad] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 9BB32CD7-F9B7-4187-A393-F852F9676E56])
+2026-12-04 17:35:13.204 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::constructor, site isolation enabled 0
+2026-12-04 17:35:13.207 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-04 17:35:13.208 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x1058aeb00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 723 (elapsed = 1), _expireHandler: (null)
+2026-12-04 17:35:13.208 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x105994230> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x1058aeb00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 723 (elapsed = 1))
+2026-12-04 17:35:13.208 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x105994230> for task identifier: 1
+2026-12-04 17:35:13.214 Df Heather[14708:bc9d] [com.apple.WebKit:Media] PlaybackSessionManagerProxy::PlaybackSessionManagerProxy(2906663760)
+2026-12-04 17:35:13.217 Df Heather[14708:bc9d] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::VideoPresentationManagerProxy(2906663760)
+2026-12-04 17:35:13.241 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x1110c80c0 - [PID=0] WebProcessProxy::addExistingWebPage: webPage=0x105ae0718, pageProxyID=7, webPageID=8
+2026-12-04 17:35:13.245 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSwapping] 0x1110ac0e0 - [PID=0] WebProcessCache::updateCapacity: Cache is disabled by client
+2026-12-04 17:35:13.247 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.apple.WebKit.GPU'
+2026-12-04 17:35:13.248 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/tmp/com.apple.WebKit.GPU'
+2026-12-04 17:35:13.249 Df Heather[14708:bc9d] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-04 17:35:13.249 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0150 - [PID=0, throttler=0x11110c270] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-04 17:35:13.279 Df Heather[14708:bc9d] [com.apple.WebKit:TextInteraction] Conforming to BrowserEngineKit text input protocol
+2026-12-04 17:35:13.345 Df Heather[14708:bca9] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.PointerUI.pointeruid.service
+2026-12-04 17:35:13.345 Df Heather[14708:bca9] [com.apple.xpc:connection] [0x10594f480] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:13.357 Df Heather[14708:bca7] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.GPU instance ID: Optional([_EXExtensionInstanceIdentifier: D9E17189-AB64-4394-9D5F-928FD1B022C5])
+2026-12-04 17:35:13.375 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::loadRequest:
+2026-12-04 17:35:13.387 Df Heather[14708:bc9d] [com.apple.runningboard:connection] Creating side-channel connection to com.apple.runningboard
+2026-12-04 17:35:13.387 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x10594fac0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-04 17:35:13.389 Df Heather[14708:bc9d] [com.apple.runningboard:process] Hit the server for a process handle 14909c6500003974 that resolved to: [app<com.jennermediagroup.heather((null))>:14708]
+2026-12-04 17:35:13.389 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::WebPageProxy::shouldForceForegroundPriorityForClientNavigation() returns 1 based on PageClient::canTakeForegroundAssertions()
+2026-12-04 17:35:13.390 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0210 - [PID=0, throttler=0x1110c8150] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Client navigation'
+2026-12-04 17:35:13.390 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::loadRequestWithNavigationShared:
+2026-12-04 17:35:13.401 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::NetworkProcessProxy
+2026-12-04 17:35:13.401 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/ResourceLoadStatistics'
+2026-12-04 17:35:13.402 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.jennermediagroup.heather/WebKit/NetworkCache'
+2026-12-04 17:35:13.403 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.jennermediagroup.heather/WebKit/HSTS'
+2026-12-04 17:35:13.404 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/ResourceMonitorThrottler'
+2026-12-04 17:35:13.404 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/LocalStorage'
+2026-12-04 17:35:13.404 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/IndexedDB'
+2026-12-04 17:35:13.405 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/Default'
+2026-12-04 17:35:13.405 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.jennermediagroup.heather/WebKit/CacheStorage'
+2026-12-04 17:35:13.405 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.jennermediagroup.heather/WebKit/ServiceWorkers'
+2026-12-04 17:35:13.405 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.jennermediagroup.heather/WebKit/AlternativeServices'
+2026-12-04 17:35:13.406 Df Heather[14708:bc9d] [com.apple.CFNetwork:Default] Initializing CFHTTPCookieStorage singleton
+2026-12-04 17:35:13.406 Df Heather[14708:bc9d] [com.apple.CFNetwork:Default] Creating default cookie storage with process/bundle identifier
+2026-12-04 17:35:13.409 Df Heather[14708:bc9d] [com.apple.network:] networkd_settings_read_from_file_locked initialized networkd settings by reading plist directly
+2026-12-04 17:35:13.410 Df Heather[14708:bc9d] [com.apple.network:] networkd_settings_read_from_file_locked initialized networkd settings by reading plist directly
+2026-12-04 17:35:13.413 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Cookies'
+2026-12-04 17:35:13.413 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/Caches/com.apple.WebKit.Networking'
+2026-12-04 17:35:13.413 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Bundle/Application/F809F068-7BBF-4241-BD0D-9AA2E753C414/Heather.app'
+2026-12-04 17:35:13.419 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0240 - [PID=0, throttler=0x11112c220] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Process initialization'
+2026-12-04 17:35:13.425 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1111240e0 - NavigationState is taking a process network assertion because a page load started
+2026-12-04 17:35:13.425 Df Heather[14708:bc9d] [com.apple.WebKit:Process] Taking network activity on WebProcess with PID 0
+2026-12-04 17:35:13.425 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e02a0 - [PID=0, throttler=0x1110c8150] ProcessThrottler::Activity::Activity: Starting background activity / 'Page Load'
+2026-12-04 17:35:13.438 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e78c84e8>
+2026-12-04 17:35:13.439 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-04 17:35:13.439 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-04 17:35:13.439 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x105b6d360>
+2026-12-04 17:35:13.440 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x105b6d360>
+2026-12-04 17:35:13.441 Df Heather[14708:bc9d] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x105b94240>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 724 (elapsed = 0).
+2026-12-04 17:35:13.441 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 2048 -> 2080; animating application lifecycle event: 1
+2026-12-04 17:35:13.442 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.443 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.444 Df Heather[14708:bc9d] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x105a02450>; with scene: <UIWindowScene: 0x105b8ca00>
+2026-12-04 17:35:13.444 Df Heather[14708:bc9d] [com.apple.BacklightServices:scenes] 0x1059cf210 setDelegate:<0x1059cf150 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.445 Df Heather[14708:bcb0] [com.apple.extensionkit:launch] Launching process with config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: EA585FB3-D0F9-46CF-B12E-22B73A22EBE5])
+2026-12-04 17:35:13.445 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.445 Df Heather[14708:bc9d] [com.apple.UIKit:EventDeferring] [0x105a02370] Initialized with scene: <UIWindowScene: 0x105b8ca00>; behavior: <_UIEventDeferringBehavior_iOS: 0x105bc0280>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-04 17:35:13.446 Df Heather[14708:bc9d] [com.apple.BoardServices:XPCErrors] [C:3] Alloc com.apple.backboard.hid-services.xpc
+2026-12-04 17:35:13.447 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x105bbc280] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:13.448 E  Heather[14708:bcb0] [com.apple.extensionkit:default] Failed to resolve host network app id to config: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: EA585FB3-D0F9-46CF-B12E-22B73A22EBE5])
+2026-12-04 17:35:13.450 Df Heather[14708:bc9d] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x105862820; process scope; status: target> was:none
+2026-12-04 17:35:13.450 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPad to LastOneWins
+2026-12-04 17:35:13.451 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x105b8ca00; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.451 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Focus system enabled
+2026-12-04 17:35:13.451 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x1058f9fe0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:13.452 Df Heather[14708:bca9] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:EventDeferring] [0x105a02370] Scene target of event deferring environments did update: scene: 0x105b8ca00; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x105b8ca00; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x1059cf630: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPad to SystemShellManaged
+2026-12-04 17:35:13.452 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x105b8ca00; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x105b8ca00: Window scene became target of keyboard environment
+2026-12-04 17:35:13.453 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.454 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.456 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.525 Df Heather[14708:bc9d] [com.apple.UIKit:PointerLockState] preferredPointerLockStatus updated: scene: <UIWindowScene: 0x105b8ca00; role: UIWindowSceneSessionRoleApplication; persistentIdentifier: 5A1A8036-F173-4186-87DC-D7026D552AF1; activationState: UISceneActivationStateUnattached>; viewController: <_TtGC7SwiftUI19UIHostingControllerGVS_15ModifiedContentVS_7AnyViewVS_12RootModifier__: 0x10599f200>; preferredPointerLockStatus: _UIPointerLockStatusUnlocked
+2026-12-04 17:35:13.531 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-04 17:35:13.531 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x105b8ca00: Window became key in scene: UIWindow: 0x1059a0400; contextId: 0xB0BC286F: reason: UIWindowScene: 0x105b8ca00: Window requested to become key in scene: 0x1059a0400
+2026-12-04 17:35:13.531 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x105b8ca00; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x1059a0400; reason: UIWindowScene: 0x105b8ca00: Window requested to become key in scene: 0x1059a0400
+2026-12-04 17:35:13.531 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Window did become application key: UIWindow: 0x1059a0400; contextId: 0xB0BC286F; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.531 Df Heather[14708:bc9d] [com.apple.UIKit:EventDeferring] [0x105a02370] Begin local event deferring requested for token: 0x1059ca5e0; environments: 1; reason: UIWindowScene: 0x105b8ca00: Begin event deferring in keyboardFocus for window: 0x1059a0400
+2026-12-04 17:35:13.533 Df Heather[14708:bcaf] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-04 17:35:13.535 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.536 Df Heather[14708:bcaf] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x105862820; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1; status: ancestor> was:target
+2026-12-04 17:35:13.540 Df Heather[14708:bc9d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1  persistentID: 5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.540 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 2080
+2026-12-04 17:35:13.540 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-04 17:35:13.540 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::applicationWillEnterForegroundForMedia: isSuspendedUnderLock? 0
+2026-12-04 17:35:13.541 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-04 17:35:13.541 Df Heather[14708:bc9d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-04 17:35:13.544 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.555 A  Heather[14708:bc9d] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:13.601 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.611 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x1110c0100 - ApplicationStateTracker::setIsInBackground: 0
+2026-12-04 17:35:13.611 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x1110c0100 - ApplicationStateTracker: add observers for scene
+2026-12-04 17:35:13.611 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x105a08000 - WKApplicationStateTrackingView: View with page [0x105ae0718, pageProxyID=7] was added to a window, _lastObservedStateWasBackground=0, isNowBackground=0
+2026-12-04 17:35:13.650 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::updateActivityState: view visibility state changed 0 -> 1
+2026-12-04 17:35:13.659 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] Activating connection to server: (null)
+2026-12-04 17:35:13.660 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] server remote target <BSXPCServiceConnectionProxy<BKSKeyboardServiceClientToServerIPC>: 0x1059c50a0>
+2026-12-04 17:35:13.660 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: YES
+2026-12-04 17:35:13.662 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] connected: (
+    "<BKSHIDKeyboardDevice: 0x105afe4e0> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.663 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: NO
+2026-12-04 17:35:13.663 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] disconnected: (
+    "<BKSHIDKeyboardDevice: 0x105afe4e0> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.664 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: YES
+2026-12-04 17:35:13.666 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] connected: (
+    "<BKSHIDKeyboardDevice: 0x105afe5e0> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.666 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: NO
+2026-12-04 17:35:13.666 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] disconnected: (
+    "<BKSHIDKeyboardDevice: 0x105afe5e0> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.681 Df Heather[14708:bcad] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.WebContent([app<com.jennermediagroup.heather((null))>:14708])>{vt hash: 71395982}[uuid:9BB32CD7-F9B7-4187-A393-F852F9676E56]{definition:com.apple.WebKit.WebContent[extension][client]}:14714]
+2026-12-04 17:35:13.682 Df Heather[14708:bc9d] [com.apple.UIKit:HardwareKeyboard] -[UIApplication GSKeyboardForHWLayout:senderID:forceRebuild:createIfNeeded:], New hardware layout is created with US layout and 0 standardType.
+2026-12-04 17:35:13.684 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: YES
+2026-12-04 17:35:13.684 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] connected: (
+    "<BKSHIDKeyboardDevice: 0x105afe840> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.684 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] currently observing: NO
+2026-12-04 17:35:13.684 Df Heather[14708:bc9d] [com.apple.BackBoard:Keyboard] disconnected: (
+    "<BKSHIDKeyboardDevice: 0x105afe840> {\134n    senderID: 0xACEFADE00000003;\134n    transport: <nil>;\134n    language: <nil>;\134n    layout: US;\134n    countryCode: 0;\134n    standardType: 4294967295;\134n    subinterfaceID: 0;\134n    capsLockKeyHasLanguageSwitchLabel: NO;\134n    globeKeyLabelHasGlobeSymbol: NO;\134n}"
+)
+2026-12-04 17:35:13.685 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::viewIsBecomingVisible:
+2026-12-04 17:35:13.737 Df Heather[14708:bc9d] [com.apple.WebKit:ScreenTime] Screen Time has updated to use the system shield for any blocked URL.
+2026-12-04 17:35:13.737 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=0] WebPageProxy::updateThrottleState: UIProcess is taking a foreground assertion because the view is visible
+2026-12-04 17:35:13.737 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0330 - [PID=0, throttler=0x1110c8150] ProcessThrottler::Activity::Activity: Starting foreground activity / 'View is visible'
+2026-12-04 17:35:13.747 Df Heather[14708:bc9d] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(10)::hideContentUntilPendingUpdate
+2026-12-04 17:35:13.747 Df Heather[14708:bc9d] [com.apple.WebKit:ViewState] 0x105ab8000 (pageProxyID=7) -[WKWebView _endLiveResize]
+2026-12-04 17:35:13.855 Df Heather[14708:bcad] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.WebContent instance ID: Optional([_EXExtensionInstanceIdentifier: 9BB32CD7-F9B7-4187-A393-F852F9676E56]) pid: 14714.
+2026-12-04 17:35:13.855 A  Heather[14708:bcaf] (RunningBoardServices) didChangeInheritances
+2026-12-04 17:35:13.855 Df Heather[14708:bcad] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:13.857 A  Heather[14708:bca5] (RunningBoardServices) didChangeInheritances
+2026-12-04 17:35:13.884 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x1058f94a0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:13.935 Df Heather[14708:bc9d] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [CA732D2C-EBA9-43D0-916A-3524C65CE19E] (reporting strategy default)>
+2026-12-04 17:35:13.935 Df Heather[14708:bc9d] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [C8EB802E-FB3D-49B1-BB5E-0B6C46EB4934] (reporting strategy default)>
+2026-12-04 17:35:13.935 Df Heather[14708:bc9d] [com.apple.network:activity] Set activity <nw_activity 50:1 [CA732D2C-EBA9-43D0-916A-3524C65CE19E] (reporting strategy default)> as the global parent
+2026-12-04 17:35:13.936 Df Heather[14708:bc9d] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-04 17:35:13.945 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x134534dc0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:13.946 Df Heather[14708:bc9d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1  persistentID: 5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.946 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.947 Df Heather[14708:bc9d] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-04 17:35:13.963 Df Heather[14708:bc9d] [com.apple.gamecontroller:Session] Creating the shared game controller session...
+2026-12-04 17:35:13.979 Df Heather[14708:bc9d] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x105861800; process scope; status: target> was:none
+2026-12-04 17:35:13.979 A  Heather[14708:bc9d] (GameController) [GCDeviceSession] Activate
+2026-12-04 17:35:13.992 Df Heather[14708:bc9d] [com.apple.UIKit:EventDeferring] [0x105a02370] Scene target of event deferring environments did update: scene: 0x105b8ca00; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-04 17:35:13.992 Df Heather[14708:bc9d] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x105b8ca00; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.993 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:13.995 Df Heather[14708:bc9d] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.jennermediagroup.heather-5A1A8036-F173-4186-87DC-D7026D552AF1  persistentID: 5A1A8036-F173-4186-87DC-D7026D552AF1
+2026-12-04 17:35:13.995 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-04 17:35:13.996 Df Heather[14708:bc9d] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-04 17:35:13.997 Df Heather[14708:bc9d] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-04 17:35:13.997 Df Heather[14708:bc9d] [com.apple.WebKit:Fullscreen] PlaybackSessionManagerProxy::applicationDidBecomeActive(2906663760)
+2026-12-04 17:35:13.998 A  Heather[14708:bc9d] (GameController) Notify ApplicationDidBecomeActive
+2026-12-04 17:35:14.044 Df Heather[14708:bc9d] [com.apple.gamecontroller:Session] Connected devices changed (2 added, 0 removed) -> [2] {(
+    <GCKeyboard 0x1345c94c0 'Generic Keyboard'>,
+    <GCController 0x105910d00 'MFi'/'Gamepad'>
+)}
+2026-12-04 17:35:14.045 Df Heather[14708:bc9d] [com.apple.CoreAnalytics:client] No XPC connection in Simulator
+2026-12-04 17:35:14.046 Df Heather[14708:bc9d] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
+    <GCKeyboard 0x1345c94c0 'Generic Keyboard'>,
+    <GCController 0x105910d00 'MFi'/'Gamepad'>
+)}
+2026-12-04 17:35:14.046 Df Heather[14708:bc9d] [com.apple.gamecontroller:Session] Connected devices changed (0 added, 0 removed) -> [2] {(
+    <GCKeyboard 0x1345c94c0 'Generic Keyboard'>,
+    <GCController 0x105910d00 'MFi'/'Gamepad'>
+)}
+2026-12-04 17:35:14.046 A  Heather[14708:bc9d] (GameControllerFoundation) [HID Event System Client] Activate
+2026-12-04 17:35:14.047 Df Heather[14708:bc9d] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-04 17:35:14.048 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-04 17:35:14.050 Df Heather[14708:bca5] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-04 17:35:14.051 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x134534c80] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-04 17:35:14.060 Df Heather[14708:bc9d] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-04 17:35:14.061 Df Heather[14708:bc9d] [com.apple.UIKit:KeyboardSceneDelegate] forceReloadInputViews
+2026-12-04 17:35:14.061 Df Heather[14708:bc9d] [com.apple.UIKit:KeyboardSceneDelegate] Reloading input views for key-window scene responder: <(null): 0x0; > force:Y
+2026-12-04 17:35:14.062 Df Heather[14708:bc9d] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-04 17:35:14.066 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x105b94240>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 724 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e78c84e8>
+2026-12-04 17:35:14.067 Df Heather[14708:bc9d] (WebKit) WebContent[14714] Installed launch log hook
+2026-12-04 17:35:14.068 Df Heather[14708:bcca] [com.apple.xpc:connection] [0x134534280] activating connection: mach=true listener=false peer=false name=com.apple.fontservicesd
+2026-12-04 17:35:14.089 Df Heather[14708:bca5] [com.apple.xpc:session] [0x13451ea80] Session created.
+2026-12-04 17:35:14.089 Df Heather[14708:bca5] [com.apple.xpc:session] [0x13451ea80] Session created from connection [0x134535540]
+2026-12-04 17:35:14.089 Df Heather[14708:bca5] [com.apple.xpc:connection] [0x134535540] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-04 17:35:14.090 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x1110c80c0 - [PID=14714] WebProcessProxy::didFinishLaunching:
+2026-12-04 17:35:14.090 F  Heather[14708:bc9d] [com.apple.WebKit:Process] WebContent process (0x1110c80c0) took 1.027519 seconds to launch
+2026-12-04 17:35:14.090 A  Heather[14708:bc9d] (libsystem_trace.dylib) Activity for state dumps
+2026-12-04 17:35:14.091 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x105b6d360> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x105b94240>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 724 (elapsed = 1))
+2026-12-04 17:35:14.092 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110c8150 - [PID=14714] ProcessThrottler::didConnectToProcess
+2026-12-04 17:35:14.093 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110c8150 - [PID=14714] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=3, backgroundActivities=5)
+2026-12-04 17:35:14.093 Df Heather[14708:bca5] [com.apple.xpc:session] [0x13451ea80] Session activated
+2026-12-04 17:35:14.094 Df Heather[14708:bc9d] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:14.095 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.095 Df Heather[14708:bca9] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x105b6d360> for task identifier: 2
+2026-12-04 17:35:14.095 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x134515f40 - WKProcessAssertionBackgroundTaskManager: beginBackgroundTaskWithName
+2026-12-04 17:35:14.095 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] WKProcessAssertionBackgroundTaskManager: Took a FinishTaskInterruptable assertion for own process
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110c80c0 - [PID=14714] WebProcessProxy::didChangeThrottleState: type=2
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110c80c0 - [PID=14714] WebProcessProxy::didChangeThrottleState(Foreground) Taking foreground assertion for network process
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0360 - [PID=0, throttler=0x11112c220] ProcessThrottler::Activity::Activity: Starting foreground activity / 'Networking for foreground view(s)'
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0390 - [PID=0, throttler=0x11110c270] ProcessThrottler::Activity::Activity: Starting foreground activity / 'GPU for foreground view(s)'
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x1110c80c0) state = 1 has connection = 1 XPC endpoint message = 0x0
+2026-12-04 17:35:14.096 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x101947760] invalidated after the last release of the connection object
+2026-12-04 17:35:14.097 Sd Heather[14708:0] (21AB2359-DEEC-3444-94FE-B7257E43BE34) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-04 17:35:14.097 Sd Heather[14708:0] (C5DE29B6-3E2C-34DE-AA3C-32346C8FF586) UAUserActivity
+UAUserActivityManager supportsActivityContinuation=YES isEnabled=YES serverPid=0 PROJECT:UserActivity-551
+2026-12-04 17:35:14.097 Df Heather[14708:bca9] [com.apple.WebKit:ProcessSuspension] 0x1111480c0 - ProcessAssertion::acquireSync Trying to take RBS assertion 'WebProcess Foreground Assertion' for process with PID=14714
+2026-12-04 17:35:14.107 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.115 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.117 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.125 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.125 Df Heather[14708:bca9] [com.apple.WebKit:ProcessSuspension] 0x1111480c0 - ProcessAssertion() Successfully granted capability
+2026-12-04 17:35:14.127 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.142 Df Heather[14708:bc9d] [com.apple.network:activity] <nw_activity 50:1 [CA732D2C-EBA9-43D0-916A-3524C65CE19E] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 2803ms
+2026-12-04 17:35:14.142 Df Heather[14708:bc9d] [com.apple.network:activity] <nw_activity 50:2 [C8EB802E-FB3D-49B1-BB5E-0B6C46EB4934] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 2802ms
+2026-12-04 17:35:14.142 Df Heather[14708:bc9d] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [CA732D2C-EBA9-43D0-916A-3524C65CE19E] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-04 17:35:14.142 Df Heather[14708:bc9d] [com.apple.network:activity] Unset the global parent activity
+2026-12-04 17:35:14.142 Df Heather[14708:bc9d] [com.apple.app_launch_measurement:ApplicationLaunch] alm_release_pageins_recording_assertion: releasing pageins recording assertion
+2026-12-04 17:35:14.143 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.158 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.161 Df Heather[14708:bca7] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.GPU([app<com.jennermediagroup.heather((null))>:14708])>{vt hash: 223737757}[uuid:D9E17189-AB64-4394-9D5F-928FD1B022C5]{definition:com.apple.WebKit.GPU[extension][client]}:14715]
+2026-12-04 17:35:14.161 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.170 A  Heather[14708:bcca] (CoreFoundation) Updating Key-Value Observers Of Preferences
+2026-12-04 17:35:14.189 Df Heather[14708:bca7] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.GPU instance ID: Optional([_EXExtensionInstanceIdentifier: D9E17189-AB64-4394-9D5F-928FD1B022C5]) pid: 14715.
+2026-12-04 17:35:14.189 Df Heather[14708:bca7] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:14.191 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x134536800] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:14.257 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e00c0 - [PID=14714, throttler=0x1110c8150] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-04 17:35:14.261 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11112c190 - NetworkProcessProxy::getNetworkProcessConnection: Taking a background assertion because web process pid 14714 (core identifier 2) is requesting a connection
+2026-12-04 17:35:14.263 Df Heather[14708:bc9d] [com.apple.WebKit:Process] WebContent[14714] getNetworkProcessConnection: Request connection for core identifier 2
+2026-12-04 17:35:14.427 Df Heather[14708:bcb0] [com.apple.runningboard:process] Starting death monitoring for handle [xpcservice<com.apple.WebKit.Networking([app<com.jennermediagroup.heather((null))>:14708])>{vt hash: 114736818}[uuid:EA585FB3-D0F9-46CF-B12E-22B73A22EBE5]{definition:com.apple.WebKit.Networking[extension][client]}:14716]
+2026-12-04 17:35:14.436 Df Heather[14708:bcb0] [com.apple.extensionkit:launch] Created new process ExtensionProcess: bundleID: com.apple.WebKit.Networking instance ID: Optional([_EXExtensionInstanceIdentifier: EA585FB3-D0F9-46CF-B12E-22B73A22EBE5]) pid: 14716.
+2026-12-04 17:35:14.436 Df Heather[14708:bcb0] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:14.440 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x134536580] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:14.446 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11110c1e0 - GPUProcessProxy::didFinishLaunching:
+2026-12-04 17:35:14.447 F  Heather[14708:bc9d] [com.apple.WebKit:Process] GPU process (0x11110c1e0) took 1.200190 seconds to launch
+2026-12-04 17:35:14.447 A  Heather[14708:bc9d] (libsystem_trace.dylib) Activity for state dumps
+2026-12-04 17:35:14.447 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11110c1e0 - GPUProcessProxy::connectionWillOpen:
+2026-12-04 17:35:14.447 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11110c270 - [PID=14715] ProcessThrottler::didConnectToProcess
+2026-12-04 17:35:14.447 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11110c270 - [PID=14715] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=2, backgroundActivities=1)
+2026-12-04 17:35:14.447 Df Heather[14708:bc9d] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:14.447 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x11110c1e0) state = 1 has connection = 1 XPC endpoint message = 0x0
+2026-12-04 17:35:14.448 Df Heather[14708:bca7] [com.apple.WebKit:ProcessSuspension] 0x111148180 - ProcessAssertion::acquireSync Trying to take RBS assertion 'GPUProcess Foreground Assertion' for process with PID=14715
+2026-12-04 17:35:14.450 A  Heather[14708:bcb0] (CoreServicesInternal) CFURLCreateBookmarkData
+2026-12-04 17:35:14.454 Df Heather[14708:bca7] [com.apple.WebKit:ProcessSuspension] 0x111148180 - ProcessAssertion() Successfully granted capability
+2026-12-04 17:35:14.641 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0150 - [PID=14715, throttler=0x11110c270] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-04 17:35:14.703 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::didFinishLaunching
+2026-12-04 17:35:14.703 F  Heather[14708:bc9d] [com.apple.WebKit:Process] Networking process (0x11112c190) took 1.302320 seconds to launch
+2026-12-04 17:35:14.703 A  Heather[14708:bc9d] (libsystem_trace.dylib) Activity for state dumps
+2026-12-04 17:35:14.704 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11112c220 - [PID=14716] ProcessThrottler::didConnectToProcess
+2026-12-04 17:35:14.704 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11112c220 - [PID=14716] ProcessThrottler::setThrottleState: Updating process assertion type to 3 (foregroundActivities=2, backgroundActivities=2)
+2026-12-04 17:35:14.704 Df Heather[14708:bc9d] [com.apple.WebKit:Process] AssertionCapability::AssertionCapability: taking assertion Foreground
+2026-12-04 17:35:14.704 Df Heather[14708:bcac] [com.apple.WebKit:ProcessSuspension] 0x111148240 - ProcessAssertion::acquireSync Trying to take RBS assertion 'NetworkProcess Foreground Assertion' for process with PID=14716
+2026-12-04 17:35:14.705 Df Heather[14708:bcac] [com.apple.WebKit:ProcessSuspension] 0x111148240 - ProcessAssertion() Successfully granted capability
+2026-12-04 17:35:14.711 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x1110c80c0) state = 1 has connection = 1 XPC endpoint message = 0x105910400
+2026-12-04 17:35:14.711 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11112c190 - NetworkProcessProxy::sendXPCEndpointToProcess(0x11110c1e0) state = 1 has connection = 1 XPC endpoint message = 0x105910400
+2026-12-04 17:35:14.712 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x10194cb20] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:14.748 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0240 - [PID=14716, throttler=0x11112c220] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Process initialization'
+2026-12-04 17:35:14.766 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] WebContent[14714] Received Launch Services database
+2026-12-04 17:35:14.767 Df Heather[14708:bc9d] [com.apple.WebKit:Process] WebContent[14714] 0x10e060100 - [sessionID=1] WebProcess::initializeLogForwarding: Debug logging enabled: 0
+2026-12-04 17:35:14.768 Df Heather[14708:bc9d] [com.apple.WebKit:Process] WebContent[14714] WebProcess::platformInitializeWebProcess
+2026-12-04 17:35:14.775 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x10194dca0] activating connection: mach=false listener=true peer=false name=(anonymous)
+2026-12-04 17:35:14.775 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x10194dca0] Connection returned listener port: 0x3c03
+2026-12-04 17:35:14.775 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x10194dde0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-04 17:35:14.775 Df Heather[14708:bc9d] [com.apple.xpc:connection] WebContent[14714] [0x10510c000] activating connection: mach=false listener=false peer=true name=com.apple.xpc.anonymous.0x10194dca0.peer[14714].0x10510c000
+2026-12-04 17:35:14.826 Df Heather[14708:bc9d] [com.apple.Accessibility:AXSupportCommon] WebContent[14714] Application accessibility enabled: 0, (
+	0   libAccessibility.dylib              0x0000000192a7d6d4 _AXSApplicationAccessibilitySetEnabled + 80
+	1   WebKit                              0x000000018e85517c _ZN6WebKit10WebProcess28platformInitializeWebProcessERNS_28WebProcessCreationParametersE + 2196
+	2   WebKit                              0x000000018ea4ba0c _ZN6WebKit10WebProcess20initializeWebProcessEONS_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEE + 188
+	3   WebKit                              0x000000018e399bdc _ZN3IPC18handleMessageAsyncIN8Messages10WebProcess20InitializeWebProcessENS_10ConnectionEN6WebKit10WebProcessES6_FvONS5_28WebProcessCreationParametersEON3WTF17CompletionHandlerIFvN7WebCore15ProcessIdentityEEEEEEEvRT0_RNS_7DecoderEPT1_MT2_T3_ + 228
+	4   WebKit                              0x000000018ee1a098 _ZN3IPC10Connection15dispatchMessageEN3WTF9UniqueRefINS_7DecoderEEE + 620
+	5   WebKit                              0x000000018ee357e0 _Z<…>
+2026-12-04 17:35:14.826 Df Heather[14708:bc9d] [com.apple.Accessibility:AXSupportCommon] WebContent[14714] Stored App AX setting: 0
+2026-12-04 17:35:14.829 Df Heather[14708:bc9d] [com.apple.Accessibility:AXSupportCommon] WebContent[14714] AXS AccessibilityEnabled: (app ax: 0), ax settings: 0, cached: 0
+2026-12-04 17:35:14.830 Df Heather[14708:bcb0] [com.apple.xpc:connection] [0x134534dc0] Re-initialization successful; calling out to event handler with XPC_ERROR_CONNECTION_INTERRUPTED
+2026-12-04 17:35:15.321 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::decidePolicyForNavigationAction: frameID=4294967297, isMainFrame=1, navigationID=14
+2026-12-04 17:35:15.349 Df Heather[14708:bce3] [com.apple.WebKit:RemoteLayerBuffers] WebContent[14714]: [renderingBackend=11] Created rendering backend for pageProxyID=7, webPageID=8
+2026-12-04 17:35:15.349 A  Heather[14708:bcb0] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-04 17:35:15.350 Df Heather[14708:bcb0] [com.apple.xpc:connection] [0x134534000] activating connection: mach=true listener=false peer=false name=com.apple.Safari.SafeBrowsing.Service
+2026-12-04 17:35:15.350 Df Heather[14708:bce3] [com.apple.WebKit:Process] WebContent[14714] GPUProcessConnection::create - 0x10e0c79c0
+2026-12-04 17:35:15.365 Df Heather[14708:bc9d] [com.apple.WebKit:AppSSO] 0x1110d80b0 - SOAuthorizationCoordinator::tryAuthorize
+2026-12-04 17:35:15.378 A  Heather[14708:bc9d] (AppSSO) canPerformAuthorizationWithURL
+2026-12-04 17:35:15.381 A  Heather[14708:bc9d] (AppSSOCore) canPerformAuthorizationWithURL
+2026-12-04 17:35:15.404 Df Heather[14708:bc9d] [com.apple.authkit:nto] Fetching native takeover URLs
+2026-12-04 17:35:15.411 Df Heather[14708:bc9d] [com.apple.xpc:connection] [0x134535180] activating connection: mach=true listener=false peer=false name=com.apple.ak.authorizationservices.xpc
+2026-12-04 17:35:15.412 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/tmp/com.jennermediagroup.heather/WebKit/MediaCache'
+2026-12-04 17:35:15.413 Df Heather[14708:bc9d] [com.apple.WebKit:Sandbox] Successfully created a sandbox extension for '/Users/runner/Library/Developer/CoreSimulator/Devices/F96F32EC-427D-431A-9F18-DAF9335A1068/data/Containers/Data/Application/C1156FDC-FC48-4F09-873D-ED6147F34A00/Library/WebKit/com.jennermediagroup.heather/WebsiteData/MediaKeys/v1'
+2026-12-04 17:35:15.413 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x11110c1e0 - GPUProcessProxy is taking a background assertion because a web process is requesting a connection
+2026-12-04 17:35:15.437 Df Heather[14708:bcb0] [com.apple.authkit:nto] URL shouldn't be processed
+2026-12-04 17:35:15.438 Df Heather[14708:bcb0] [com.apple.AppSSO:SOConfigurationClient] -[SOConfigurationClient init]  on <SOConfigurationClient: 0x105bc3c80>
+2026-12-04 17:35:15.440 Df Heather[14708:bcb0] [com.apple.xpc:connection] [0x134535680] activating connection: mach=true listener=false peer=false name=com.apple.AppSSO.service-xpc
+2026-12-04 17:35:15.440 Df Heather[14708:bcb0] [com.apple.AppSSO:SOServiceConnection] <SOServiceConnection: 0x105bc3d00>: new XPC connection
+2026-12-04 17:35:15.441 Df Heather[14708:bcac] [com.apple.AppSSO:SOConfigurationClient] -[SOConfigurationClient _reloadConfig]  on <SOConfigurationClient: 0x105bc3c80>
+2026-12-04 17:35:15.441 Df Heather[14708:bcac] [com.apple.AppSSO:SOClient] -[SOClient configurationWithCompletion:]  on <SOClient: 0x1059e9d00>
+2026-12-04 17:35:15.561 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x11110c1e0 - GPUProcessProxy::didCreateContextForVisibilityPropagation: webPageProxyID: 7, pagePID: 8, contextID: 3
+2026-12-04 17:35:15.562 Df Heather[14708:bc9d] [com.apple.WebKit:Process] Created visibility propagation interaction <_UIVisibilityPropagationInteraction: 0x105860ea0> for process with PID=14715
+2026-12-04 17:35:15.571 Df Heather[14708:bce3] [com.apple.WebKit:Process] WebContent[14714] 0x10e0c79c0 - GPUProcessConnection::didInitialize
+2026-12-04 17:35:15.573 Df Heather[14708:bce3] [com.apple.Accessibility:AXCommon] WebContent[14714] Read Per-App on Init: Smart invert = (null)
+2026-12-04 17:35:16.124 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access quirks from WebPrivacy.
+2026-12-04 17:35:16.124 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request storage access user agent string quirks from WebPrivacy.
+2026-12-04 17:35:16.124 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request query parameters from WebPrivacy.
+2026-12-04 17:35:16.125 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request known fingerprinting scripts from WebPrivacy: Error Domain=WebPrivacyErrorDomain Code=1001 "List data not found" UserInfo={NSLocalizedDescription=List data not found}
+2026-12-04 17:35:16.152 Df Heather[14708:bc9d] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(10)::hideContentUntilPendingUpdate completed
+2026-12-04 17:35:16.164 Df Heather[14708:bc9d] [com.apple.WebKit:RemoteLayerTree] RemoteLayerTreeDrawingAreaProxy(10) Unhiding layer tree
+2026-12-04 17:35:16.188 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134611cc0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:16.323 Df Heather[14708:bcac] [com.apple.AppSSO:SOClient] configurationWithCompletion: success = YES, error = (null)
+2026-12-04 17:35:16.325 Df Heather[14708:bc9d] [com.apple.WebKit:AppSSO] SOAuthorizationCoordinator::tryAuthorize: The requested URL is not registered for AppSSO handling. No further action needed.
+2026-12-04 17:35:16.325 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::decidePolicyForNavigationAction: listener called: frameID=4294967297, isMainFrame=1, navigationID=14, policyAction=Use, isAppBoundDomain=0, wasNavigationIntercepted=0
+2026-12-04 17:35:16.326 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::receivedNavigationActionPolicyDecision: frameID=4294967297, isMainFrame=1, navigationID=14, policyAction=Use
+2026-12-04 17:35:16.326 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSwapping] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::decidePolicyForNavigationAction: keep using process 14714 for navigation, reason=Process has not yet committed any provisional loads
+2026-12-04 17:35:16.326 Df Heather[14708:bc9d] [com.apple.WebKit:Process] 0x1110c80c0 - [PID=14714] WebProcessProxy::canTerminateAuxiliaryProcess: returns false (pageCount=1, remotePageCount=0, provisionalPageCount=0, suspendedPageCount=0, m_isInProcessCache=0, m_shutdownPreventingScopeCounter=0)
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebFrameLoaderClient::dispatchDecidePolicyForNavigationAction: Got policyAction Use from async IPC
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:Loading] WebContent[14714] 0x10e028fc0 - [pageID=8, frameID=4294967297] PolicyChecker::checkNavigationPolicy: continuing because this policyAction from dispatchDecidePolicyForNavigationAction is Use
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::stopAllLoaders: m_provisionalDocumentLoader=0, m_documentLoader=4547448832
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4547440640 (was 0)
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::continueLoadAfterNavigationPolicy: Setting provisional document loader (m_provisionalDocumentLoader=4547440640)
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=1, new=1, old=0)
+2026-12-04 17:35:16.327 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4547440640)
+2026-12-04 17:35:16.328 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::prepareForLoadStart: Starting frame load
+2026-12-04 17:35:16.328 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: ProgressTracker::progressStarted: frameID 4294967297, value 0.100000, tracked frames 1, originating frameID 4294967297, isMainLoad 1
+2026-12-04 17:35:16.329 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didStartProvisionalLoadForFrame: frameID=4294967297, isMainFrame=1
+2026-12-04 17:35:16.329 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x1110c80c0 - [PID=14714] WebProcessProxy::didStartProvisionalLoadForMainFrame:
+2026-12-04 17:35:16.329 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, isMainFrame=1] DocumentLoader::startLoadingMainResource: Starting load
+2026-12-04 17:35:16.330 E  Heather[14708:bce3] [com.apple.WebKit:ResourceLoadStatistics] WebContent[14714] Unable to filter tracking query parameters (missing data)
+2026-12-04 17:35:16.333 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=18] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:16.333 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=18 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:16.333 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] 0x10e0680e0 - [resourceLoader=0x10f280000, frameLoader=0x10e1b8100, frame=0x10e027260, webPageID=8, frameID=4294967297, resourceID=18] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-04 17:35:16.333 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=18] WebURLSchemeTaskProxy::startLoading
+2026-12-04 17:35:16.371 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=18] WebURLSchemeTaskProxy::didReceiveData: Received data during response processing, queuing it.
+2026-12-04 17:35:16.371 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=18] WebURLSchemeTaskProxy::didComplete
+2026-12-04 17:35:17.910 A  Heather[14708:bc9d] (libsystem_containermanager.dylib) container_system_group_path_for_identifier
+2026-12-04 17:35:17.910 Df Heather[14708:bc9d] [com.apple.containermanager:xpc] Requesting container lookup; class = 13, identifier = com.apple.nsurlsessiond, group_identifier = systemgroup.com.apple.nsurlstoragedresources, create = 1, temp = 0, euid = 501, uid = 501
+2026-12-04 17:35:17.910 A  Heather[14708:bc9d] (libsystem_containermanager.dylib) container_query_t
+2026-12-04 17:35:17.910 Df Heather[14708:bc9d] [com.apple.containermanager:xpc] Query; euid = 501, uid = 501, class = 13, identifier = [com.apple.nsurlsessiond](1), flags = 900000003
+2026-12-04 17:35:17.912 Df Heather[14708:bc9d] [com.apple.containermanager:unspecified] _container_query_get_result_at_index: success
+2026-12-04 17:35:17.912 A  Heather[14708:bc9d] (libsystem_containermanager.dylib) container_copy_object
+2026-12-04 17:35:17.912 Df Heather[14708:bc9d] [com.apple.containermanager:unspecified] container_system_group_path_for_identifier: success
+2026-12-04 17:35:17.917 Df Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] StorageAccessPromptQuirkController::didUpdateCachedListData: Loaded 1 storage access prompt(s) quirks from WebPrivacy.
+2026-12-04 17:35:21.122 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::setDocumentLoader: Setting document loader to 4547440640 (was 4547448832)
+2026-12-04 17:35:21.124 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, isMainFrame=1] DocumentLoader::detachFromFrame
+2026-12-04 17:35:21.124 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, isMainFrame=1] DocumentLoader::stopLoading
+2026-12-04 17:35:21.124 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4547440640)
+2026-12-04 17:35:21.124 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4547440640)
+2026-12-04 17:35:21.143 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didNavigateWithNavigationDataShared:
+2026-12-04 17:35:21.154 E  Heather[14708:bce3] [com.apple.WebKit:ResourceLoadStatistics] WebContent[14714] Unable to hide query parameters from script (missing data)
+2026-12-04 17:35:21.154 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-04 17:35:21.154 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=1)
+2026-12-04 17:35:21.186 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=32, new=1, old=1)
+2026-12-04 17:35:21.186 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didCommitLoadForFrame: frameID=4294967297, isMainFrame=1
+2026-12-04 17:35:21.191 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request allowed query parameters from WebPrivacy.
+2026-12-04 17:35:21.284 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::freezeLayerTree: Adding a reason to freeze layer tree (reason=128, new=129, old=1)
+2026-12-04 17:35:21.294 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=25] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.294 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=25 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.294 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-04 17:35:21.294 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=3, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-04 17:35:21.296 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:21.365 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=18] WebURLSchemeTaskProxy::didComplete
+2026-12-04 17:35:21.366 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=18 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:21.680 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-04 17:35:21.680 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-04 17:35:21.680 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=25] WebResourceLoader::didFinishResourceLoad: (length=1241)
+2026-12-04 17:35:21.681 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=25 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:21.681 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=128, new=1, old=129)
+2026-12-04 17:35:21.759 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=26] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.759 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=26 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.759 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] 0x10e0680e0 - [resourceLoader=0x10f00e000, frameLoader=0x10e1b8100, frame=0x10e027260, webPageID=8, frameID=4294967297, resourceID=26] WebLoaderStrategy::tryLoadingUsingURLSchemeHandler: URL will be handled by a UIProcess URL scheme handler
+2026-12-04 17:35:21.759 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=26] WebURLSchemeTaskProxy::startLoading
+2026-12-04 17:35:21.828 Df Heather[14708:bc9d] [com.apple.UserNotifications:Connections] [com.jennermediagroup.heather] Creating a user notification center
+2026-12-04 17:35:21.829 Df Heather[14708:bc9d] [com.apple.UserNotifications:Connections] [com.jennermediagroup.heather] Getting notification settings (async)
+2026-12-04 17:35:21.833 Df Heather[14708:bca9] [com.apple.xpc:connection] [0x1345375c0] activating connection: mach=true listener=false peer=false name=com.apple.usernotifications.listener
+2026-12-04 17:35:21.847 Df Heather[14708:bca9] [com.apple.UserNotifications:Connections] [com.jennermediagroup.heather] Got notification settings [ hasResult: 1 hasCompletionHandler: 1 ]
+2026-12-04 17:35:21.872 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=32] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.873 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=32 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.873 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=32] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-04 17:35:21.873 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=33] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=33 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=34] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=34 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-04 17:35:21.895 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:21.904 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=38] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:21.904 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=38 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:21.904 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=38] WebLoaderStrategy::scheduleLoad: URL will be loaded as data
+2026-12-04 17:35:21.904 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=0, frameID=0, resourceID=0] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:21.915 Df Heather[14708:bce3] [com.apple.WebKit:ProcessSuspension] WebContent[14714]: [webPageID=8] WebPage::unfreezeLayerTree: Removing a reason to freeze layer tree (reason=1, new=0, old=1)
+2026-12-04 17:35:21.915 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didFinishDocumentLoadForFrame: frameID=4294967297, isMainFrame=1
+2026-12-04 17:35:21.916 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [pageID=8, frameID=4294967297, isMainFrame=1] LocalFrameView::fireLayoutRelatedMilestonesIfNeeded: Firing first visually non-empty layout milestone on the main frame
+2026-12-04 17:35:21.916 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstVisuallyNonEmptyLayout)
+2026-12-04 17:35:21.916 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstVisuallyNonEmptyLayoutForFrame
+2026-12-04 17:35:21.916 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::completePageTransitionIfNeeded: dispatching didCompletePageTransition
+2026-12-04 17:35:21.952 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidFirstLayoutForFrame
+2026-12-04 17:35:21.952 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstLayout)
+2026-12-04 17:35:21.953 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714] [schemeHandler=1, webPageID=8, frameID=4294967297, taskID=26] WebURLSchemeTaskProxy::didComplete
+2026-12-04 17:35:21.953 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=26 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:21.954 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-04 17:35:21.956 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=32 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4547477504 (was 0)
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=0, frameID=8589934593, isMainFrame=1] DocumentLoader::attachToFrame
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4547477504 (was 0)
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setDocumentLoader: Setting document loader to 4547477504 (was 0)
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4547477504)
+2026-12-04 17:35:21.957 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4547477504)
+2026-12-04 17:35:21.959 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=0, frameID=8589934593, isMainFrame=1] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-04 17:35:21.959 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4547477504)
+2026-12-04 17:35:21.959 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934593 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=38 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 4547481600 (was 0)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=0, frameID=8589934594, isMainFrame=1] DocumentLoader::attachToFrame
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 4547481600 (was 0)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setDocumentLoader: Setting document loader to 4547481600 (was 0)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::transitionToCommitted: Clearing provisional document loader (m_provisionalDocumentLoader=4547481600)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setProvisionalDocumentLoader: Setting provisional document loader to 0 (was 4547481600)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=0, frameID=8589934594, isMainFrame=1] DocumentLoader::startLoadingMainResource: Returning empty document
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setPolicyDocumentLoader: Setting policy document loader to 0 (was 4547481600)
+2026-12-04 17:35:21.989 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=0 frameID=8589934594 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-04 17:35:22.003 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=48] ResourceLoader::willSendRequestInternal: calling completion handler
+2026-12-04 17:35:22.003 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=48 SubResourceLoader::willSendRequestInternal: resource load finished; calling completion handler
+2026-12-04 17:35:22.003 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebLoaderStrategy::scheduleLoad: URL will be scheduled with the NetworkProcess
+2026-12-04 17:35:22.003 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebLoaderStrategy::scheduleLoad: Resource is being scheduled with the NetworkProcess (priority=2, existingNetworkResourceLoadIdentifierToResume=0)
+2026-12-04 17:35:22.003 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebResourceLoader::WebResourceLoader
+2026-12-04 17:35:22.013 Df Heather[14708:bce3] [com.apple.WebKit:Layout] WebContent[14714]: [webFrameID=4294967297, webPageID=8] WebLocalFrameLoaderClient::dispatchDidReachLayoutMilestone: dispatching DidReachLayoutMilestone (milestones=DidFirstMeaningfulPaint)
+2026-12-04 17:35:22.015 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-04 17:35:22.015 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-04 17:35:22.016 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=33] WebResourceLoader::didFinishResourceLoad: (length=15732)
+2026-12-04 17:35:22.016 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=33 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:22.022 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-04 17:35:22.022 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=34] WebResourceLoader::didFinishResourceLoad: (length=15932)
+2026-12-04 17:35:22.022 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=34 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:22.107 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebResourceLoader::didReceiveResponse: (httpStatusCode=200)
+2026-12-04 17:35:22.121 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebResourceLoader::didReceiveData: Started receiving data
+2026-12-04 17:35:22.122 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: [webPageID=8, frameID=4294967297, resourceID=48] WebResourceLoader::didFinishResourceLoad: (length=38776)
+2026-12-04 17:35:22.122 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8, frameID=4294967297, resourceID=48 SubResourceLoader::didFinishLoading
+2026-12-04 17:35:22.128 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::setState: main frame load completed
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]: Memory usage info dump at MainFrameLoadCompleted:
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   page_count: 1
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   backforward_cache_page_count: 0
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   document_count: 3
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   javascript_gc_heap_capacity_mb: 6
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   javascript_gc_heap_extra_memory_size_mb: 0
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   internal_mb: 26
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   compressed_mb: 0
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   phys_footprint_mb: 28
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   resident_size_mb: 159
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]:   virtual_size_mb: 418659
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: ProgressTracker::progressCompleted: frameID 4294967297, value 0.885607, tracked frames 1, originating frameID 4294967297, isMainLoad 1
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:Network] WebContent[14714]: ProgressTracker::finalProgressComplete: value 0.885607, tracked frames 0, originating frameID 4294967297, isMainLoad 1, isMainLoadProgressing 0
+2026-12-04 17:35:22.134 Df Heather[14708:bce3] [com.apple.WebKit:ResourceLoading] WebContent[14714]: [pageID=8 frameID=4294967297 isMainFrame=1] FrameLoader::checkLoadCompleteForThisFrame: Finished frame load
+2026-12-04 17:35:22.137 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didFinishLoadForFrame: frameID=4294967297, isMainFrame=1
+2026-12-04 17:35:22.137 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1111240e0 - NavigationState will release its process network assertion soon because the page load completed
+2026-12-04 17:35:22.137 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e0210 - [PID=14714, throttler=0x1110c8150] ProcessThrottler::Activity::invalidate: Ending foreground activity / 'Client navigation'
+2026-12-04 17:35:22.137 E  Heather[14708:bc9d] [com.apple.WebKit:ResourceLoadStatistics] Failed to request restricted opener domains from WebPrivacy
+2026-12-04 17:35:22.497 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134611f40; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:22.550 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134612620; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:22.564 Df Heather[14708:bc9d] [com.apple.WebKit:Loading] 0x105ae0718 - [pageProxyID=7, webPageID=8, PID=14714] WebPageProxy::didGeneratePageLoadTiming: url=<private> firstVisualLayout=5.588 firstMeaningfulPaint=6.135 domContentLoaded=5.588 loadEvent=5.806 subresourcesFinished=5.795
+2026-12-04 17:35:23.156 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134612580; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:23.224 Df Heather[14708:bc9d] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x105b8ca00> (5A1A8036-F173-4186-87DC-D7026D552AF1)
+2026-12-04 17:35:23.245 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134612260; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:23.364 Df Heather[14708:bc9d] [com.apple.UIKit:UIFocus] Failed to update focus with context <UIFocusUpdateContext: 0x134611cc0; previouslyFocusedItem: (nil); nextFocusedItem: (nil); focusHeading: None>. No additional info available.
+2026-12-04 17:35:25.139 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1111240e0 NavigationState is releasing background process assertion because a page load completed
+2026-12-04 17:35:25.139 Df Heather[14708:bc9d] [com.apple.WebKit:Process] Dropping network activity on WebProcess with PID 14714
+2026-12-04 17:35:25.139 Df Heather[14708:bc9d] [com.apple.WebKit:ProcessSuspension] 0x1110e02a0 - [PID=14714, throttler=0x1110c8150] ProcessThrottler::Activity::invalidate: Ending background activity / 'Page Load'
+2026-12-04 17:35:32.138 Df Heather[14708:bce3] [com.apple.WebKit:PerformanceLogging] WebContent[14714]: PerformanceMonitor::measurePostLoadMemoryUsage: Process was using 29170112 bytes of memory after the page load.
