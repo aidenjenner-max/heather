@@ -1,6 +1,6 @@
 name: TestFlight upload
 # Builds a signed Heather app on a GitHub Mac and uploads it to App Store Connect / TestFlight.
-# Run it from the Actions tab ("Run workflow") or by pushing a tag named testflight-<anything>.
+# Run it from the Actions tab ("Run workflow"), or edit ios/RELEASE (a short note about the build) and push to main.
 #
 # One-time setup (repo Settings -> Secrets and variables -> Actions -> New repository secret):
 #   ASC_KEY_ID     the App Store Connect API key's Key ID
@@ -11,7 +11,8 @@ name: TestFlight upload
 on:
   workflow_dispatch:
   push:
-    tags: ['testflight-*']
+    branches: [main]
+    paths: ['ios/RELEASE']
 permissions:
   contents: read
 concurrency:
