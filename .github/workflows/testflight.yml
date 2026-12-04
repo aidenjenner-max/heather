@@ -81,7 +81,7 @@ jobs:
           echo "--- signed app:"; codesign -dvv build/export/Payload/Heather.app 2>&1 | grep -E "Authority|TeamIdentifier" | tee -a export.log
           echo "--- entitlements:"; codesign -d --entitlements :- build/export/Payload/Heather.app 2>&1 | tee -a export.log
           codesign -d --entitlements :- build/export/Payload/Heather.app 2>&1 | grep -q "applinks:heather-delta.vercel.app" || { echo "::error::Invite links (associated domains) missing from the signed app"; exit 1; }
-                - name: Upload to TestFlight
+      - name: Upload to TestFlight
         run: |
           set -o pipefail
           xcodebuild -exportArchive -archivePath build/Heather.xcarchive -exportOptionsPlist ExportUpload.plist \
