@@ -6,7 +6,7 @@ QS = [{"id":"q1","author_id":"s","author_name":"Sarah","question":"Where did Gra
        "note":"He was so nervous he nearly dropped the ring in the sand!","created_at":"2026-12-06T10:00:00Z","answers":[], "waiting":["me","l","t","a","j"]},
       {"id":"q2","author_id":"l","author_name":"Linda","question":"What was the name of our first dog?","answer":"Biscuit","wrong":["Rusty","Daisy"],
        "note":"","created_at":"2026-12-07T10:00:00Z","answers":[], "waiting":["me","s","t","a","j"]}]
-CIRCLE = {"token":"x","family_name":"The Jenners","invite_code":"ABCDEFGH","me":{"id":"me","name":"Heather","is_founder":True},
+CIRCLE = {"token":"x","family_name":"The Parkers","invite_code":"ABCDEFGH","me":{"id":"me","name":"Heather","is_founder":True},
           "members":[{"id":i,"name":n,"is_founder":i=="me"} for i,n in MEM],"questions":QS,"blocked":[],"synced":9e15,"seenAt":0}
 frames = []
 async def main():
