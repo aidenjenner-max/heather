@@ -338,6 +338,27 @@ label.lab { font-weight: 700; display: block; margin-bottom: 6px; }
 .agree { display: flex; gap: 12px; align-items: flex-start; font-size: 1rem; line-height: 1.4; padding: 12px; border: 2px solid var(--line); border-radius: 14px; cursor: pointer; }
 .agree input { width: 28px; height: 28px; flex: none; margin: 0; accent-color: var(--accent); }
 .dialog .center { text-align: center; display: grid; place-items: center; gap: 8px; }
+/* First-time tour: the highlighted thing dims everything else with its own huge shadow; the card sits in #layer */
+.tour-target { position: relative; z-index: 8; box-shadow: 0 0 0 5px var(--sun), 0 0 0 200vmax rgba(18, 1, 39, 0.62) !important; border-radius: 20px; animation: tourRing 1.6s ease-in-out infinite; }
+#nav .tour-target { z-index: 2; border-radius: 16px; background: var(--surface); color: var(--accent); }
+@keyframes tourRing { 0%, 100% { box-shadow: 0 0 0 5px var(--sun), 0 0 0 200vmax rgba(18, 1, 39, 0.62); } 50% { box-shadow: 0 0 0 9px var(--sun), 0 0 0 200vmax rgba(18, 1, 39, 0.62); } }
+@media (prefers-reduced-motion: reduce) { .tour-target { animation: none; } }
+.tour { position: fixed; inset: 0; z-index: 30; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; padding: 16px 16px calc(16px + env(safe-area-inset-bottom)); }
+.tour.solo { justify-content: center; background: rgba(18, 1, 39, 0.62); }
+.tour.at-top { justify-content: flex-start; padding-top: calc(16px + env(safe-area-inset-top)); }
+.tour-card { background: var(--surface); color: var(--ink); border: 3px solid var(--sun); border-radius: 24px; padding: 18px 20px 20px; width: 100%; max-width: 520px; display: flex; flex-direction: column; gap: 10px; box-shadow: 0 14px 40px rgba(0, 0, 0, 0.35); }
+.tour-card h2 { margin: 0; font-size: 1.5rem; }
+.tour-card p { margin: 0; font-size: 1.15rem; line-height: 1.45; }
+.tour-top { display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+.tour-step { font-weight: 800; color: var(--muted); font-size: 0.95rem; }
+.tour-skip { border: 0; background: transparent; color: var(--muted); font: inherit; font-weight: 700; text-decoration: underline; min-height: 44px; padding: 0 6px; cursor: pointer; }
+.tour-art { display: flex; justify-content: center; }
+.tour-dots { display: flex; justify-content: center; gap: 7px; margin: 2px 0; }
+.tour-dots i { width: 10px; height: 10px; border-radius: 50%; background: var(--line); }
+.tour-dots i.on { background: var(--accent); }
+.tour-btns { display: grid; grid-template-columns: 1fr 2fr; gap: 10px; }
+.tour-btns.first { grid-template-columns: 1fr; }
+.tour-btns .btn { min-height: 56px; font-size: 1.15rem; margin: 0; }
 .toast { position: fixed; left: 50%; bottom: 110px; transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 14px 22px; border-radius: 16px; font-weight: 700; z-index: 20; max-width: calc(100% - 32px); text-align: center; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 @media (max-width: 420px) {
@@ -1355,6 +1376,107 @@ function go(v, opts = {}) {
   document.getElementById("app").focus({ preventScroll: true });
 }
 
+/* ---------- First-time tour ----------
+   Shown once on the Today screen after the welcome (and once for anyone who joined before it existed).
+   Replay any time from Settings → "Show me around". */
+const TOUR = () => [
+  { h: `Welcome, ${S.name || "friend"}!`, p: "Here's a quick look around Heather. It takes less than a minute. Tap Next to go on, or Skip if you'd rather explore on your own.", art: bean("cheer", 96) },
+  { t: ".gcards .gcard", h: "Today's plan", p: "Four games are picked for you every day. Tap the big Play button on a card to start." },
+  { t: ".today-strip", h: "Today's flower", p: "Each game you finish helps today's flower grow, from a seed to full bloom." },
+  { t: ".ml-card", h: "Memory Lane", p: "Questions about days gone by, plus memories your family adds just for you." },
+  { t: ".more-games", h: "More games", p: "Want to keep going? Play any of these whenever you like." },
+  { t: '#nav [data-go="garden"]', h: "Levels", p: "Flower Match levels. Swap flowers to make rows of three, one level at a time." },
+  { t: '#nav [data-go="progress"]', h: "Garden", p: "See every flower you've grown, and a report on how your brain is doing." },
+  { t: '#nav [data-go="family"]', h: "Family", p: "Invite your family and share memory questions with each other." },
+  { t: '#nav [data-go="settings"]', h: "Settings", p: "Make the text bigger, turn sounds on or off, or see this tour again." }
+];
+let tourAt = -1;
+function maybeTour() {
+  if (S.toured || tourAt >= 0 || view !== "home" || !S.started) return;
+  if (navigator.webdriver && !window.HEATHER_TOUR_AUTO) return;   // automated tests start it on purpose
+  if (document.querySelector(".overlay")) return;
+  startTour();
+}
+function startTour() { tourAt = 0; if (view !== "home") go("home"); showTourStep(); }
+function endTour(finished) {
+  document.querySelectorAll(".tour-target").forEach(e => e.classList.remove("tour-target"));
+  const t = document.querySelector(".tour"); if (t) t.remove();
+  window.removeEventListener("resize", tourResize);
+  document.removeEventListener("keydown", tourKey);
+  tourAt = -1; S.toured = true; save();
+  window.scrollTo(0, 0);
+  if (finished) toast("You're all set. Enjoy your games!");
+  setTimeout(showTrophyUnlocks, 400);
+}
+function tourResize() { if (tourAt >= 0) placeTour(); }
+function tourKey(e) {
+  if (tourAt < 0) return;
+  if (e.key === "Escape") endTour(false);
+  else if (e.key === "ArrowRight") tourMove(1);
+  else if (e.key === "ArrowLeft") tourMove(-1);
+}
+function tourMove(d) {
+  const steps = TOUR(); tourAt += d;
+  if (tourAt >= steps.length) return endTour(true);
+  if (tourAt < 0) tourAt = 0;
+  showTourStep();
+}
+function tourTarget(step) {
+  if (!step.t) return null;
+  const el = document.querySelector(step.t);
+  return el && el.offsetParent !== null ? el : null;
+}
+function placeTour() {
+  const steps = TOUR(), step = steps[tourAt], el = tourTarget(step), box = document.querySelector(".tour");
+  if (!box) return;
+  document.querySelectorAll(".tour-target").forEach(e => e !== el && e.classList.remove("tour-target"));
+  box.classList.toggle("solo", !el); box.classList.remove("at-top");
+  if (!el) return;
+  el.classList.add("tour-target");
+  const inNav = !!el.closest("#nav"), card = box.querySelector(".tour-card");
+  if (inNav) { box.style.paddingBottom = `calc(${document.getElementById("nav").offsetHeight + 14}px + env(safe-area-inset-bottom))`; return; }
+  box.style.paddingBottom = "";
+  // Put the highlighted part near the top of the screen and the card at the bottom.
+  // If the card would cover most of it (small phones, tall cards), move the card to the top instead.
+  const r = el.getBoundingClientRect(), vh = window.innerHeight, ch = card.getBoundingClientRect().height;
+  window.scrollTo({ top: Math.max(0, window.scrollY + r.top - 76), behavior: "instant" });
+  const r2 = el.getBoundingClientRect();
+  if (r2.top + Math.min(r2.height, 140) > vh - ch - 24) {
+    box.classList.add("at-top");
+    window.scrollTo({ top: Math.max(0, window.scrollY + r2.top - ch - 40), behavior: "instant" });
+  }
+}
+function showTourStep() {
+  const steps = TOUR(), step = steps[tourAt], n = steps.length;
+  let box = document.querySelector(".tour");
+  if (!box) {
+    box = document.createElement("div"); box.className = "tour";
+    box.setAttribute("role", "dialog"); box.setAttribute("aria-modal", "true"); box.setAttribute("aria-labelledby", "tour-h");
+    document.getElementById("layer").appendChild(box);
+    window.addEventListener("resize", tourResize);
+    document.addEventListener("keydown", tourKey);
+  }
+  const last = tourAt === n - 1;
+  box.innerHTML = `<div class="tour-card">
+      <div class="tour-top"><span class="tour-step">${tourAt + 1} of ${n}</span><button class="tour-skip" data-tour="skip">${last ? "Close" : "Skip tour"}</button></div>
+      ${step.art ? `<div class="tour-art">${step.art}</div>` : ""}
+      <h2 id="tour-h">${esc(step.h)}</h2>
+      <p>${esc(step.p)}</p>
+      <div class="tour-dots" aria-hidden="true">${steps.map((_, i) => `<i class="${i === tourAt ? "on" : ""}"></i>`).join("")}</div>
+      <div class="tour-btns ${tourAt === 0 ? "first" : ""}">
+        ${tourAt === 0 ? "" : `<button class="btn secondary" data-tour="back">Back</button>`}
+        <button class="btn" data-tour="next">${last ? "Start playing" : tourAt === 0 ? "Show me around" : "Next"}</button>
+      </div>
+    </div>`;
+  box.onclick = e => {
+    const b = e.target.closest("[data-tour]"); if (!b) return;
+    sfx.soft();
+    ({ skip: () => endTour(false), back: () => tourMove(-1), next: () => tourMove(1) })[b.dataset.tour]();
+  };
+  placeTour();
+  box.querySelector('[data-tour="next"]').focus({ preventScroll: true });
+}
+
 /* ---------- Welcome ---------- */
 function invitedBanner() {
   const by = S.invitedBy, fam = S.circle && S.circle.family_name;
@@ -1408,7 +1530,7 @@ function renderWelcome() {
     if (!S.name) { document.getElementById("w-msg").textContent = "Please type your first name."; nm.focus(); return; }
     S.started = true; S.startedAt = S.startedAt || dayKey(); welcomeStep = ACCOUNTS_ON ? "start" : "name"; save(); go("home");
     if (S.setupThenMemory) { S.setupThenMemory = false; save(); toast(`Welcome, ${S.name}! Now add a memory for the family.`); return goAddMemory(); }
-    toast(S.invitedBy || inCircle() ? `Welcome to Heather, ${S.name}!` : `Welcome, ${S.name}!`);
+    if (S.toured) toast(S.invitedBy || inCircle() ? `Welcome to Heather, ${S.name}!` : `Welcome, ${S.name}!`);
   };
 }
 function sizePicker() {
@@ -1457,7 +1579,7 @@ function renderHome() {
       <div class="week">${week.map(w => `<div class="d"><span>${w.lab}</span><span class="dot ${w.on ? "on" : ""} ${w.today ? "today" : ""}">${w.on ? "✓" : ""}</span></div>`).join("")}</div>
     </section>
     ${shareCardHTML()}`;
-  setTimeout(showTrophyUnlocks, 600);
+  if (!S.toured) setTimeout(maybeTour, 500); else setTimeout(showTrophyUnlocks, 600);
   maybeInviteNudge();
 }
 
@@ -5418,7 +5540,7 @@ function checkTrophies() {
 }
 function showTrophyUnlocks() {
   checkTrophies();
-  if (!trophyQueue.length || document.querySelector(".overlay")) return;
+  if (!trophyQueue.length || document.querySelector(".overlay, .tour")) return;
   const t = trophyQueue.shift();
   sfx.win();
   dialog(`<div class="center">
@@ -5538,6 +5660,7 @@ function renderSettings() {
       <input type="text" id="set-name" value="${esc(S.name)}">
     </div>
     <div class="card"><h3>Text size</h3>${sizePicker()}</div>
+    <div class="card"><h3>Show me around</h3><p class="muted small">A quick tour of where everything is in Heather.</p><button class="btn secondary" id="replay-tour">Start the tour</button></div>
     <div class="card">
       <div class="setting"><div><strong>Extra-strong contrast</strong><p class="muted small">Black and white with thicker edges</p></div>${sw("contrast", "Extra-strong contrast")}</div>
       <div class="setting"><div><strong>Dark background</strong><p class="muted small">Light text on a dark page. Light is easier to read for most people, but some prefer this in the evening.</p></div>${sw("dark", "Dark background")}</div>
@@ -5575,6 +5698,7 @@ function renderSettings() {
   if (NATIVE) wireReminder();
   const nm = document.getElementById("set-name");
   nm.addEventListener("change", () => { S.name = nm.value.trim() || S.name; save(); renderChrome(); toast("Name saved."); });
+  document.getElementById("replay-tour").onclick = () => startTour();
   document.getElementById("save-family").onclick = () => { S.family = document.getElementById("set-family").value.trim(); save(); toast(S.family ? "Note saved. It's on the Today screen." : "Note removed."); };
   document.getElementById("reset").onclick = () => dialog(`<h2>Start fresh?</h2><p>This clears every streak, star and puzzle saved on this device. It can't be undone.</p><button class="btn block" style="background:var(--heart);border-color:var(--heart)" id="do-reset">Yes, clear everything</button><button class="btn block secondary" data-close>Keep my progress</button>`,
     o => o.querySelector("#do-reset").onclick = () => { const nm2 = S.name; S = freshState(); S.name = nm2; save(); cloudPush(); o.remove(); applySettings(); welcomeStep = "name"; go("welcome"); });
