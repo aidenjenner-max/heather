@@ -465,7 +465,10 @@ body[data-contrast="high"] .yr { --ml-bg: #fff; --ml-edge: #000; --ml-ink: #000;
 .yr-stats div { background: rgba(255, 255, 255, 0.6); border: 2px solid var(--ml-edge); border-radius: 18px; padding: 12px 6px; display: flex; flex-direction: column; }
 :root[data-theme="dark"] .yr-stats div { background: rgba(0, 0, 0, 0.18); }
 .yr-stats b { font-family: var(--display); font-size: 1.9em; line-height: 1.1; }
-.yr-stats span { font-size: .88em; line-height: 1.25; }
+.yr-stats > div { container-type: inline-size; }
+/* Labels and numbers shrink just enough to stay inside their box at the biggest text sizes */
+.yr-stats span { font-size: min(.88em, 16.5cqi); line-height: 1.25; overflow-wrap: anywhere; }
+.yr-stats b { font-size: min(1.9em, 30cqi); }
 .yr-stats div { padding: 12px 4px !important; min-width: 0; }
 .yr-podium { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
 .yr-podium li { display: flex; align-items: center; gap: 10px; font-size: 1.1em; padding: 8px 10px; border-radius: 16px; background: rgba(255, 255, 255, 0.55); }

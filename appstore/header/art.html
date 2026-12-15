@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:Fredoka;src:url(f700.woff2);font-weight:700}
+@font-face{font-family:Fredoka;src:url(f600.woff2);font-weight:600}
+html,body{margin:0}
+.c{position:relative;overflow:hidden;background:linear-gradient(170deg,#FFE9C7 0%,#FFD3C4 55%,#F7C6DA 100%)}
+.blob{position:absolute;border-radius:50%;filter:blur(2px)}
+.phone{position:absolute;background:#120127;border-radius:9%/4.3%;padding:1.6%;box-shadow:0 40px 90px rgba(110,40,70,.28),0 8px 20px rgba(110,40,70,.18)}
+.phone img{display:block;width:100%;border-radius:8%/3.7%}
+.h{position:absolute;left:0;right:0;text-align:center;font-family:Fredoka;font-weight:700;color:#3A1A3F;letter-spacing:-.5px}
+.sub{position:absolute;left:0;right:0;text-align:center;font-family:Fredoka;font-weight:600;color:#8A4A6E}
+.cap{position:absolute;text-align:center;font-family:Fredoka;font-weight:600;color:#3A1A3F}
+</style></head><body><div class="c" id="c"></div>
+<script>
+const q=new URLSearchParams(location.search), kind=q.get("k"), W=+q.get("w"), H=+q.get("h"), c=document.getElementById("c");
+c.style.width=W+"px"; c.style.height=H+"px";
+const blob=(x,y,r,col,o)=>{const b=document.createElement("div");b.className="blob";Object.assign(b.style,{left:(x-r)+"px",top:(y-r)+"px",width:2*r+"px",height:2*r+"px",background:col,opacity:o});c.appendChild(b)};
+const phone=(src,cx,top,w,rot,z)=>{const p=document.createElement("div");p.className="phone";p.innerHTML=`<img src="${src}">`;Object.assign(p.style,{width:w+"px",left:(cx-w/2)+"px",top:top+"px",transform:`rotate(${rot}deg)`,zIndex:z});c.appendChild(p)};
+const text=(cls,t,top,size)=>{const d=document.createElement("div");d.className=cls;d.textContent=t;Object.assign(d.style,{top:top+"px",fontSize:size+"px"});c.appendChild(d)};
+// soft decorative circles in brand colours
+blob(W*0.12,H*0.25,H*0.32,"#FB903E",.16); blob(W*0.88,H*0.70,H*0.36,"#B046B1",.13); blob(W*0.80,H*0.12,H*0.18,"#FEBF0E",.18); blob(W*0.20,H*0.85,H*0.22,"#F95A77",.12);
+if(kind==="header"){
+  // one idea: the app on a phone, centred; side phones fan out behind
+  const pw=H*0.50, mid=W/2;
+  phone("s2.png", mid-pw*0.95, H*0.20, pw*0.86, -8, 1);
+  phone("s4.png", mid+pw*0.95, H*0.20, pw*0.86, 8, 1);
+  phone("s1.png", mid, H*0.08, pw, 0, 2);
+} else {
+  text("h","Gentle brain games for every day",H*0.07,H*0.072);
+  text("sub","Big text · No timers · Family memories",H*0.165,H*0.04);
+  const pw=H*0.30, gap=pw*1.22, mid=W/2, top=H*0.27;
+  [["s1.png","Four puzzles a day"],["s2.png","Memory Lane"],["s3.png","Questions from family"]].forEach(([s,cap],i)=>{
+    const cx=mid+(i-1)*gap; phone(s,cx,top,pw,0,1);
+  });
+}
+</script></body></html>
