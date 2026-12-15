@@ -1,0 +1,23 @@
+name: Keep the family circle database awake
+# Supabase free projects pause after about a week without use, which takes the family circle offline.
+# This makes one tiny read-only request every day (checking a made-up invite code) so it never pauses.
+# The key below is the public one already in the app and website; it can only call Heather's checked functions.
+on:
+  schedule:
+    - cron: '17 15 * * *'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  ping:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask the database about a made-up invite code
+        run: |
+          KEY=$(curl -s https://heather-delta.vercel.app/ | grep -o 'sb_publishable_[A-Za-z0-9_-]*' | head -1)
+          code=$(curl -s -o /tmp/out.txt -w "%{http_code}" -X POST "https://uiboclpkbhsfrygvhpue.supabase.co/rest/v1/rpc/family_preview" \
+            -H "apikey: $KEY" -H "Content-Type: application/json" -d '{"p_code":"AWAKE000"}')
+          echo "HTTP $code: $(head -c 200 /tmp/out.txt)"
+          # 400 "bad_code" is the normal answer for a made-up code: it means the database is up
+          case "$code" in 200|400) echo "Database is awake." ;; *) echo "::error::Database did not answer normally (HTTP $code). It may be paused: restore it in Supabase."; exit 1 ;; esac
