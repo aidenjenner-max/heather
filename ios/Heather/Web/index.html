@@ -3218,17 +3218,38 @@ const CIRCLE_ERRORS = {
 };
 const LIVE_HOSTS = ["heather-delta.vercel.app"];
 function isPreviewHost() { const h = location.hostname; return !NATIVE && !!h && !LIVE_HOSTS.includes(h) && !/^(localhost|127\.0\.0\.1)$/.test(h) && !/\.vercel\.app$/.test(h); }
+/* The family circle's database can fall asleep when nobody has used it for a while. The first request
+   then gets a "waking up" error (502/503/52x) before it reaches the database, so nothing was saved and
+   it's safe to try again. We wait a moment and retry a few times before showing an error. */
+const CIRCLE_WAKING = new Set([502, 503, 520, 521, 522, 523, 524, 525, 526, 530, 540, 544]);
+const CIRCLE_RETRY_WAITS = [1500, 3000, 5000];
 async function circleCall(fn, args) {
-  const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 12000);
-  try {
-    const r = await fetch(`${SUPA_URL}/rest/v1/rpc/${fn}`, { method: "POST", signal: ctl.signal, headers: { apikey: SUPA_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+  for (let attempt = 0; ; attempt++) {
+    const ctl = new AbortController(), timer = setTimeout(() => ctl.abort(), 12000);
+    let r = null, failedBeforeAnswer = false;
+    try {
+      r = await fetch(`${SUPA_URL}/rest/v1/rpc/${fn}`, { method: "POST", signal: ctl.signal, headers: { apikey: SUPA_KEY, "Content-Type": "application/json" }, body: JSON.stringify(args) });
+    } catch (e) {
+      failedBeforeAnswer = e && e.name !== "AbortError";   // no answer at all (e.g. still waking); a timeout may have been saved, so don't repeat it
+      if (!failedBeforeAnswer || isPreviewHost() || attempt >= CIRCLE_RETRY_WAITS.length || (typeof navigator !== "undefined" && navigator.onLine === false)) {
+        clearTimeout(timer);
+        const err = new Error(isPreviewHost() ? "Family circles only work on the real Heather site, not in this preview. Open heather-delta.vercel.app to start one." : "Couldn't reach the family circle. Check the internet connection and try again."); err.code = "offline"; throw err;
+      }
+    } finally { clearTimeout(timer); }
+    if (r && CIRCLE_WAKING.has(r.status) && attempt < CIRCLE_RETRY_WAITS.length) failedBeforeAnswer = true;
+    if (failedBeforeAnswer) {
+      if (attempt === 0) toast("Connecting to the family circle…");
+      await new Promise(res => setTimeout(res, CIRCLE_RETRY_WAITS[attempt]));
+      continue;
+    }
     const body = await r.json().catch(() => null);
-    if (!r.ok) { const code = body && body.message; const e = new Error(CIRCLE_ERRORS[code] || "Something went wrong. Please try again."); e.code = code; throw e; }
+    if (!r.ok) {
+      const code = body && body.message;
+      const e = new Error(CIRCLE_ERRORS[code] || (CIRCLE_WAKING.has(r.status) ? "The family circle is taking a moment to wake up. Please try again in a minute." : "Something went wrong. Please try again."));
+      e.code = code || (CIRCLE_WAKING.has(r.status) ? "waking" : undefined); throw e;
+    }
     return body;
-  } catch (e) {
-    if (e.code) throw e;
-    const err = new Error(isPreviewHost() ? "Family circles only work on the real Heather site, not in this preview. Open heather-delta.vercel.app to start one." : "Couldn't reach the family circle. Check the internet connection and try again."); err.code = "offline"; throw err;
-  } finally { clearTimeout(timer); }
+  }
 }
 function inCircle() { return !!(S.circle && S.circle.token); }
 function circleQuestions() { return (S.circle && S.circle.questions) || []; }
