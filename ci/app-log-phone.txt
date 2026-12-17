@@ -1,0 +1,717 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-17 20:52:52.285 Df Heather[3626:0] [com.apple.libsystem.libdispatch:] BUG in libdispatch: 26A434 24B8117 - 653 - 0x4
+2026-12-17 20:52:52.389 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.433 Df Heather[3626:4487] [com.apple.UIKit.tracing:UITraceManager] <compose failure [shared UUID]>
+2026-12-17 20:52:52.433 Df Heather[3626:4487] [com.apple.UIKit.tracing:UITraceManager] <compose failure [shared UUID]>
+2026-12-17 20:52:52.437 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:52.446 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:4487] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.456 Df Heather[3626:4487] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:52.457 Df Heather[3626:4487] [com.apple.BoardServices:Injection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.457 Df Heather[3626:4487] [com.apple.BoardServices:Injection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.458 Df Heather[3626:44b2] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.458 Df Heather[3626:44b2] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.463 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:52.463 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:52.463 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:52.463 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:52.464 Df Heather[3626:4487] [com.apple.runningboard:general] <compose failure [shared UUID]>
+2026-12-17 20:52:52.467 Df Heather[3626:44b5] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.477 Df Heather[3626:44b5] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.477 Df Heather[3626:44b5] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.478 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:52.479 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:52.479 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.479 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.480 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.480 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.481 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.481 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.481 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.481 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.483 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.483 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.483 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.483 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.484 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.484 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.484 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.485 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.485 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.485 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.485 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.486 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.486 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.486 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.487 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.487 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.487 Df Heather[3626:4487] [com.apple.dt.xctest:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:52.488 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.488 Df Heather[3626:4487] [com.apple.dt.xctest:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:52.488 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:4487] [com.apple.dt.xctest:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:44b2] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.489 Df Heather[3626:4487] [com.apple.dt.xctest:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:52.490 Df Heather[3626:44b9] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.491 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:52.492 Df Heather[3626:44b9] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.498 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:52.499 Df Heather[3626:4487] [com.apple.UIKit:UIScreen] <compose failure [shared UUID]>
+2026-12-17 20:52:52.499 Df Heather[3626:4487] [com.apple.UIKit:UIScreen] <compose failure [shared UUID]>
+2026-12-17 20:52:52.501 Df Heather[3626:4487] [com.apple.Accessibility:AXSupportCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:52.502 Df Heather[3626:4487] [com.apple.Accessibility:AXSupportCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:52.503 Df Heather[3626:44b9] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.503 Df Heather[3626:44b9] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.504 Df Heather[3626:44b9] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:52.505 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:52.509 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.520 A  Heather[3626:44b4] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:52.534 A  Heather[3626:44b9] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:52.599 Df Heather[3626:44b5] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.681 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:52.686 Df Heather[3626:4487] [com.apple.app_launch_measurement:ApplicationLaunch] <compose failure [shared UUID]>
+2026-12-17 20:52:52.687 Df Heather[3626:44b2] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:52.960 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:52.995 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:52.998 Df Heather[3626:44b3] [com.apple.containermanager:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:52.998 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:52.998 Df Heather[3626:44b3] [com.apple.containermanager:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:53.000 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.000 Df Heather[3626:44b3] [com.apple.containermanager:unspecified] <compose failure [shared UUID]>
+2026-12-17 20:52:53.000 Df Heather[3626:44b3] [com.apple.ManagedConfiguration:MC] <compose failure [shared UUID]>
+2026-12-17 20:52:53.013 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.014 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.049 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.052 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.053 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.056 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.110 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:53.137 Df Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:53.180 Df Heather[3626:44ba] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.205 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.205 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.206 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.242 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.278 Df Heather[3626:44b3] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:53.317 Df Heather[3626:4487] [com.apple.avkit:AVKit] <compose failure [shared UUID]>
+2026-12-17 20:52:53.331 Df Heather[3626:44b3] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.332 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.333 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.333 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.335 Df Heather[3626:44b3] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:53.336 Df Heather[3626:44b3] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.341 Df Heather[3626:44b3] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.357 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:53.365 Df Heather[3626:4487] [com.apple.WebKit:Media] <compose failure [shared UUID]>
+2026-12-17 20:52:53.366 Df Heather[3626:4487] [com.apple.WebKit:Fullscreen] <compose failure [shared UUID]>
+2026-12-17 20:52:53.382 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.385 Df Heather[3626:4487] [com.apple.WebKit:ProcessSwapping] <compose failure [shared UUID]>
+2026-12-17 20:52:53.386 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.386 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.386 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:53.386 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.396 Df Heather[3626:4487] [com.apple.WebKit:TextInteraction] <compose failure [shared UUID]>
+2026-12-17 20:52:53.412 Df Heather[3626:44b4] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.428 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:53.432 Df Heather[3626:4487] [com.apple.runningboard:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.432 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.433 Df Heather[3626:4487] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.434 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.434 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.434 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:53.435 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.435 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.435 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.435 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.435 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.436 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.437 Df Heather[3626:4487] [com.apple.CFNetwork:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:53.437 Df Heather[3626:4487] [com.apple.CFNetwork:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:53.437 Df Heather[3626:44b5] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:53.439 Df Heather[3626:4487] [com.apple.network:] <compose failure [shared UUID]>
+2026-12-17 20:52:53.440 Df Heather[3626:4487] [com.apple.network:] <compose failure [shared UUID]>
+2026-12-17 20:52:53.440 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.441 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.441 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:53.443 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.443 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.444 Df Heather[3626:4487] [com.apple.WebKit:Storage] <compose failure [shared UUID]>
+2026-12-17 20:52:53.447 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.447 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.447 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.447 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.458 Df Heather[3626:4487] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.458 Df Heather[3626:4487] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.458 Df Heather[3626:4487] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.458 Df Heather[3626:4487] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.458 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:53.460 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.461 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.461 Df Heather[3626:4487] [com.apple.UIKit:HomeAffordanceObservation] <compose failure [shared UUID]>
+2026-12-17 20:52:53.461 Df Heather[3626:4487] [com.apple.BacklightServices:scenes] <compose failure [shared UUID]>
+2026-12-17 20:52:53.462 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.462 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:53.464 Df Heather[3626:44b4] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:53.465 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.475 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.475 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.475 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.475 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.476 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.476 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.482 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.483 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.483 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.483 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.483 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.484 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.484 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.484 Df Heather[3626:4487] [com.apple.UIKit:KeyboardFocusAssistant] <compose failure [shared UUID]>
+2026-12-17 20:52:53.484 Df Heather[3626:4487] [com.apple.UIKit:KeyboardSceneDelegate] <compose failure [shared UUID]>
+2026-12-17 20:52:53.487 Df Heather[3626:4487] [com.apple.UIKit:KeyboardArbiterClientLog] <compose failure [shared UUID]>
+2026-12-17 20:52:53.487 Df Heather[3626:4487] [com.apple.UIKit:KeyboardArbiterClientLog] <compose failure [shared UUID]>
+2026-12-17 20:52:53.488 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.488 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.488 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.489 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.489 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.489 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.489 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.489 Df Heather[3626:4487] [com.apple.UIKit:KeyboardScene] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:4487] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:44e3] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:44e3] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.490 Df Heather[3626:44e3] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:53.495 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.498 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.516 Df Heather[3626:44e3] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:53.516 Df Heather[3626:44e3] [com.apple.FrontBoard:Common] <compose failure [shared UUID]>
+2026-12-17 20:52:53.529 Df Heather[3626:44e4] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.530 Df Heather[3626:44e4] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.531 A  Heather[3626:44e4] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.552 Df Heather[3626:4487] [com.apple.UIKit:Orientation] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:53.554 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:53.555 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:53.558 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.559 Df Heather[3626:4487] [com.apple.UIKit:AppLifecycle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.559 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:53.559 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:53.559 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.560 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:53.560 Df Heather[3626:4487] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.560 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.560 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.562 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.562 Df Heather[3626:4487] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.563 Df Heather[3626:4487] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.564 Df Heather[3626:44e3] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.565 Df Heather[3626:4487] [com.apple.UIKit:ScenePostSettingsUpdateResponse] <compose failure [shared UUID]>
+2026-12-17 20:52:53.565 Df Heather[3626:4487] [com.apple.UIKit:ScenePostSettingsUpdateResponse] <compose failure [shared UUID]>
+2026-12-17 20:52:53.566 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.580 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.585 Df Heather[3626:44e3] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.607 Df Heather[3626:44e4] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:53.614 Df Heather[3626:44e4] [com.apple.UIIntelligenceSupport:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:53.614 Df Heather[3626:44e4] [com.apple.xpc:session] <compose failure [shared UUID]>
+2026-12-17 20:52:53.615 Df Heather[3626:44e4] [com.apple.xpc:session] <compose failure [shared UUID]>
+2026-12-17 20:52:53.615 Df Heather[3626:44e4] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.622 Df Heather[3626:44e4] [com.apple.xpc:session] <compose failure [shared UUID]>
+2026-12-17 20:52:53.642 Df Heather[3626:44e4] [com.apple.UIIntelligenceSupport:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:53.668 A  Heather[3626:44e4] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:53.721 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.727 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.727 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.727 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.820 E  Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.820 E  Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.820 E  Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:53.820 Df Heather[3626:4487] [com.apple.WritingTools:Default] <compose failure [shared UUID]>
+2026-12-17 20:52:53.824 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.824 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.824 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.824 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.828 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.829 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.829 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.829 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.829 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.830 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.830 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.831 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.831 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.831 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.843 Df Heather[3626:4487] [com.apple.UIKit:HardwareKeyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.844 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.844 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.844 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.845 Df Heather[3626:4487] [com.apple.BackBoard:Keyboard] <compose failure [shared UUID]>
+2026-12-17 20:52:53.845 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.936 Df Heather[3626:44b5] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.941 Df Heather[3626:44b5] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:53.941 Df Heather[3626:44b5] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:53.971 Df Heather[3626:4487] [com.apple.WebKit:ScreenTime] <compose failure [shared UUID]>
+2026-12-17 20:52:53.973 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.973 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:53.973 Df Heather[3626:4487] [com.apple.WebKit:RemoteLayerTree] <compose failure [shared UUID]>
+2026-12-17 20:52:53.973 Df Heather[3626:4487] [com.apple.WebKit:ViewState] <compose failure [shared UUID]>
+2026-12-17 20:52:53.996 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:53.996 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:53.997 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:53.998 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.998 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:53.999 Df Heather[3626:4487] [com.apple.UIKit:AppLifecycle] <compose failure [shared UUID]>
+2026-12-17 20:52:53.999 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.000 Df Heather[3626:4487] [com.apple.Accessibility:AXCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:54.014 Df Heather[3626:4487] [com.apple.gamecontroller:Session] <compose failure [shared UUID]>
+2026-12-17 20:52:54.042 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.042 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.043 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.043 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.046 E  Heather[3626:4487] [com.apple.BoardServices:XPCErrors] <compose failure [shared UUID]>
+2026-12-17 20:52:54.079 Df Heather[3626:4487] [com.apple.UIKit:KeyboardFocusAssistant] <compose failure [shared UUID]>
+2026-12-17 20:52:54.079 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:54.079 Df Heather[3626:4487] [com.apple.UIKit:KeyWindow] <compose failure [shared UUID]>
+2026-12-17 20:52:54.079 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.GenerativeModels:availability] <compose failure [shared UUID]>
+2026-12-17 20:52:54.080 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:54.094 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.094 Df Heather[3626:4487] [com.apple.UIKit:AppLifecycle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.094 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:54.094 Df Heather[3626:4487] [com.apple.KeyboardArbiter:Client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.095 Df Heather[3626:4487] [com.apple.UIKit:Application] <compose failure [shared UUID]>
+2026-12-17 20:52:54.095 Df Heather[3626:4487] [com.apple.KeyboardArbiter:Client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.095 Df Heather[3626:4487] [com.apple.WebKit:Fullscreen] <compose failure [shared UUID]>
+2026-12-17 20:52:54.095 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.096 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.096 Df Heather[3626:4487] [com.apple.UIKit:DisplayLink] <compose failure [shared UUID]>
+2026-12-17 20:52:54.100 Df Heather[3626:4487] [com.apple.UIKit:ScenePostSettingsUpdateResponse] <compose failure [shared UUID]>
+2026-12-17 20:52:54.131 Df Heather[3626:4487] [com.apple.gamecontroller:Session] <compose failure [shared UUID]>
+2026-12-17 20:52:54.135 Df Heather[3626:4487] [com.apple.CoreAnalytics:client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.139 Df Heather[3626:4487] [com.apple.gamecontroller:Session] <compose failure [shared UUID]>
+2026-12-17 20:52:54.142 Df Heather[3626:4487] [com.apple.gamecontroller:Session] <compose failure [shared UUID]>
+2026-12-17 20:52:54.143 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.145 Df Heather[3626:4487] [com.apple.UIKit:UIScreen] <compose failure [shared UUID]>
+2026-12-17 20:52:54.145 Df Heather[3626:4487] [com.apple.UIKit:UIScreen] <compose failure [shared UUID]>
+2026-12-17 20:52:54.146 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.146 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.147 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.147 Df Heather[3626:4487] [com.apple.UIKit:HomeAffordanceObservation] <compose failure [shared UUID]>
+2026-12-17 20:52:54.147 Df Heather[3626:4487] [com.apple.BacklightServices:scenes] <compose failure [shared UUID]>
+2026-12-17 20:52:54.148 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.148 Df Heather[3626:4487] [com.apple.UIKit:EventDeferring] <compose failure [shared UUID]>
+2026-12-17 20:52:54.149 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.149 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.149 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.149 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.149 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.150 Df Heather[3626:4487] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.150 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.150 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.151 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.151 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.151 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.151 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.152 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.152 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.152 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.153 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.154 Df Heather[3626:4487] [com.apple.UIKit:AppLifecycle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.154 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.154 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.155 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.155 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.155 Df Heather[3626:4487] [com.apple.UIKit:ScenePostSettingsUpdateResponse] <compose failure [shared UUID]>
+2026-12-17 20:52:54.156 Df Heather[3626:4487] [com.apple.UIKit:KeyboardScene] <compose failure [shared UUID]>
+2026-12-17 20:52:54.156 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.157 Df Heather[3626:4487] [com.apple.KeyboardArbiter:Client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.158 Df Heather[3626:4487] [com.apple.KeyboardArbiter:Client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.168 Df Heather[3626:4487] [com.apple.UIKit:AppLifecycle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.168 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.168 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:54.169 Df Heather[3626:4487] [com.apple.UIKit:KeyboardScene] <compose failure [shared UUID]>
+2026-12-17 20:52:54.169 Df Heather[3626:4487] [com.apple.UIKit:KeyboardScene] <compose failure [shared UUID]>
+2026-12-17 20:52:54.169 Df Heather[3626:4487] [com.apple.UIKit:KeyboardSceneDelegate] <compose failure [shared UUID]>
+2026-12-17 20:52:54.169 Df Heather[3626:4487] [com.apple.UIKit:KeyboardSceneDelegate] <compose failure [shared UUID]>
+2026-12-17 20:52:54.169 Df Heather[3626:4487] [com.apple.UIKit:KeyboardSceneDelegate] <compose failure [shared UUID]>
+2026-12-17 20:52:54.171 Df Heather[3626:4487] [com.apple.UIKit:KeyboardSceneDelegate] <compose failure [shared UUID]>
+2026-12-17 20:52:54.171 Df Heather[3626:4487] [com.apple.KeyboardArbiter:Client] <compose failure [shared UUID]>
+2026-12-17 20:52:54.179 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.179 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.179 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.179 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.180 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.180 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.180 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.180 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.181 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.181 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.181 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.214 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.214 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.214 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.214 Df Heather[3626:4487] [com.apple.network:activity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.215 Df Heather[3626:4487] [com.apple.app_launch_measurement:ApplicationLaunch] <compose failure [shared UUID]>
+2026-12-17 20:52:54.269 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.275 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.280 Df Heather[3626:44b5] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.290 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:54.292 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:54.292 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:54.292 Df Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) <compose failure [shared UUID]>
+2026-12-17 20:52:54.292 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.292 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.301 Df Heather[3626:44b3] [com.apple.BackBoard:EventDelivery] <compose failure [shared UUID]>
+2026-12-17 20:52:54.326 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:54.326 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:54.327 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.328 Df Heather[3626:44b2] [com.apple.UIKit:BackgroundTask] <compose failure [shared UUID]>
+2026-12-17 20:52:54.341 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.343 A  Heather[3626:44e5] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.349 Df Heather[3626:44b5] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.351 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.357 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.359 Df Heather[3626:44b4] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.387 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.393 Df Heather[3626:44b4] [com.apple.extensionkit:launch] <compose failure [shared UUID]>
+2026-12-17 20:52:54.393 Df Heather[3626:44b4] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.396 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.407 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.410 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.413 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.415 Df Heather[3626:44ba] [com.apple.WebKit:EnhancedSecurity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.415 Df Heather[3626:44ba] [com.apple.WebKit:EnhancedSecurity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.415 Df Heather[3626:44ba] [com.apple.WebKit:EnhancedSecurity] <compose failure [shared UUID]>
+2026-12-17 20:52:54.435 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.445 A  Heather[3626:44b3] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.510 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.510 F  Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.510 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.510 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.511 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.511 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.511 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.511 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.512 Sd Heather[3626:0] (B76E27F9-3E90-367E-B5D5-8D8BDC140E09) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-17 20:52:54.512 Sd Heather[3626:0] (7C121EA6-AADD-382B-8110-43FABEBB6C68) UAUserActivity
+UAUserActivityManager supportsActivityContinuation=1 isEnabled=1 serverPid=0 PROJECT:UserActivity-551
+2026-12-17 20:52:54.512 Sd Heather[3626:0] (B76E27F9-3E90-367E-B5D5-8D8BDC140E09) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-17 20:52:54.512 Df Heather[3626:44b3] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.515 A  Heather[3626:44ba] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.519 Df Heather[3626:44b3] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.560 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 F  Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:54.664 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.664 Df Heather[3626:44ba] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.673 Df Heather[3626:44ba] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.680 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.680 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.681 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.745 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:54.782 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:54.787 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.787 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 Df Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 Df Heather[3626:4487] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.799 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.800 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.800 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.800 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.802 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.802 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.802 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.802 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.802 E  Heather[3626:4487] [com.apple.defaults:cfprefsd] <compose failure [shared UUID]>
+2026-12-17 20:52:54.836 Df Heather[3626:4487] [com.apple.Accessibility:AXSupportCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:54.836 Df Heather[3626:4487] [com.apple.Accessibility:AXSupportCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:54.843 Df Heather[3626:4487] [com.apple.Accessibility:AXSupportCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:54.850 Df Heather[3626:44b4] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:54.856 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:54.857 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:54.857 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:54.857 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:55.244 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.257 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.296 Df Heather[3626:4501] [com.apple.WebKit:RemoteLayerBuffers] <compose failure [shared UUID]>
+2026-12-17 20:52:55.296 Df Heather[3626:4501] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.300 F  Heather[3626:44ba] [com.apple.defaults:User Defaults] <compose failure [shared UUID]>
+2026-12-17 20:52:55.300 A  Heather[3626:44ba] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:55.300 A  Heather[3626:44ba] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:55.301 Df Heather[3626:44ba] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 Df Heather[3626:4487] [com.apple.WebKit:Sandbox] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.303 Sd Heather[3626:0] (B76E27F9-3E90-367E-B5D5-8D8BDC140E09) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-17 20:52:55.304 Sd Heather[3626:0] (7C121EA6-AADD-382B-8110-43FABEBB6C68) UAUserActivity
+UAUserActivityManager supportsActivityContinuation=1 isEnabled=1 serverPid=0 PROJECT:UserActivity-551
+2026-12-17 20:52:55.304 Sd Heather[3626:0] (B76E27F9-3E90-367E-B5D5-8D8BDC140E09) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-17 20:52:55.306 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.306 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.308 Df Heather[3626:4487] [com.apple.WebKit:ProcessSwapping] <compose failure [shared UUID]>
+2026-12-17 20:52:55.309 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.480 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.480 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.493 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.494 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 E  Heather[3626:4501] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.496 Df Heather[3626:4501] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:55.497 Df Heather[3626:4501] [com.apple.Accessibility:AXCommon] <compose failure [shared UUID]>
+2026-12-17 20:52:55.500 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.500 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.501 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.835 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.835 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.835 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.843 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.844 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.844 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.844 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.844 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.849 E  Heather[3626:4501] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:55.849 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.852 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.852 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.853 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.853 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.855 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.855 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.858 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.859 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:55.859 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.913 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.918 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.953 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:55.953 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:55.954 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.954 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.954 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:55.956 Df Heather[3626:4487] [com.apple.WebKit:RemoteLayerTree] <compose failure [shared UUID]>
+2026-12-17 20:52:55.958 Df Heather[3626:4487] [com.apple.WebKit:RemoteLayerTree] <compose failure [shared UUID]>
+2026-12-17 20:52:56.164 Df Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:56.244 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.245 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.298 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.298 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.298 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.298 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.348 Df Heather[3626:4487] [com.apple.UserNotifications:Connections] <compose failure [shared UUID]>
+2026-12-17 20:52:56.348 Df Heather[3626:4487] [com.apple.UserNotifications:Connections] <compose failure [shared UUID]>
+2026-12-17 20:52:56.349 Df Heather[3626:44e4] [com.apple.xpc:connection] <compose failure [shared UUID]>
+2026-12-17 20:52:56.372 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.372 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.372 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.372 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.375 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:56.375 Df Heather[3626:4487] [com.apple.containermanager:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:56.375 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:56.375 Df Heather[3626:4487] [com.apple.containermanager:xpc] <compose failure [shared UUID]>
+2026-12-17 20:52:56.377 A  Heather[3626:4487] (C54AD6FA-9FF2-3EDB-9C8A-53A82682D342) 
+2026-12-17 20:52:56.377 Df Heather[3626:4487] [com.apple.containermanager:unspecified] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.422 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.428 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.428 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.428 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.428 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.430 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.431 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.431 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.432 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.432 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.432 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.432 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.433 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.433 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.433 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.433 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.433 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.442 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.443 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.443 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.443 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.467 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.467 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.474 Df Heather[3626:4501] [com.apple.WebKit:Layout] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.478 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.482 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.482 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.482 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.483 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.483 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.483 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.483 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.483 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.489 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4487] [com.apple.WebKit:ActivityState] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4501] [com.apple.WebKit:Network] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 Df Heather[3626:4501] [com.apple.WebKit:ResourceLoading] <compose failure [shared UUID]>
+2026-12-17 20:52:56.490 E  Heather[3626:4487] [com.apple.WebKit:ResourceLoadStatistics] <compose failure [shared UUID]>
+2026-12-17 20:52:56.635 Df Heather[3626:4487] [com.apple.WebKit:Loading] <compose failure [shared UUID]>
+2026-12-17 20:52:58.970 Df Heather[3626:4487] [com.apple.UIKit:InterfaceStyle] <compose failure [shared UUID]>
+2026-12-17 20:52:58.988 Df Heather[3626:4487] [com.apple.runningboard:process] <compose failure [shared UUID]>
+2026-12-17 20:52:58.988 Df Heather[3626:4487] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:58.998 Df Heather[3626:4487] [com.apple.FrontBoard:SceneExtension] <compose failure [shared UUID]>
+2026-12-17 20:52:59.492 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:52:59.492 Df Heather[3626:4487] [com.apple.WebKit:Process] <compose failure [shared UUID]>
+2026-12-17 20:52:59.492 Df Heather[3626:4487] [com.apple.WebKit:ProcessSuspension] <compose failure [shared UUID]>
+2026-12-17 20:53:06.491 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
+2026-12-17 20:53:11.491 Df Heather[3626:4501] [com.apple.WebKit:PerformanceLogging] <compose failure [shared UUID]>
