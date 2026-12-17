@@ -1,1 +1,1 @@
-Build for TestFlight: family circle retries quietly while the database wakes up (retry after GitHub cancelled the last run).
+Build for TestFlight: version 1.0.1 - app screen can't be zoomed by pinch or double-tap; built with Xcode 27.

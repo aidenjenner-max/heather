@@ -20,7 +20,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   upload:
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 60
     env:
       KEY_ID: ${{ secrets.ASC_KEY_ID }}

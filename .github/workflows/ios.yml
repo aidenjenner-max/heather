@@ -13,7 +13,7 @@ concurrency:
   cancel-in-progress: true
 jobs:
   build:
-    runs-on: macos-26
+    runs-on: xcode-27
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
@@ -33,7 +33,7 @@ jobs:
           APP=$(find build/Build/Products -name 'Heather.app' -maxdepth 3 | head -1)
           RT=$(xcrun simctl list runtimes -j | python3 -c "import json,sys;r=[x for x in json.load(sys.stdin)['runtimes'] if x['platform']=='iOS' and x['isAvailable']];print(r[-1]['identifier'])")
           pick() { xcrun simctl list devicetypes -j | python3 -c "import json,sys,re;t=[x['identifier'] for x in json.load(sys.stdin)['devicetypes']];c=[i for p in sys.argv[1:] for i in t if re.search(p,i)];print(c[0] if c else '')" "$@"; }
-          PHONE=$(pick 'iPhone-17-Pro-Max' 'iPhone-16-Pro-Max' 'Pro-Max')
+          PHONE=$(pick 'iPhone-18-Pro-Max' 'iPhone-17-Pro-Max' 'iPhone-16-Pro-Max' 'Pro-Max')
           PAD=$(pick 'iPad-Pro-13-inch' 'iPad-Pro-12-9-inch')
           for KIND in phone pad; do
             TYPE=$PHONE; [ "$KIND" = pad ] && TYPE=$PAD

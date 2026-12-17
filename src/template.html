@@ -62,6 +62,7 @@ body[data-contrast="high"] .card, body[data-contrast="high"] .btn, body[data-con
 body[data-contrast="high"] .cell { border: 1px solid #000; }
 
 * { box-sizing: border-box; }
+html.native-nozoom, html.native-nozoom body { touch-action: pan-x pan-y; }   /* app only: scrolling yes, pinch and double-tap zoom no */
 html, body { margin: 0; height: 100%; }
 html { font-size: 21px; }
 body { background: var(--bg); color: var(--ink); font-family: var(--body); font-size: 1rem; line-height: 1.45; -webkit-text-size-adjust: 100%; }
@@ -957,6 +958,16 @@ const PICTURES = ["🌻","🍎","☕","🐦","🧶","🎹","🌷","🐈","⛵","
    The iOS app injects window.HEATHER_NATIVE before the page loads and listens on
    window.webkit.messageHandlers.heather for haptics, the share sheet and reminders. */
 const NATIVE = window.HEATHER_NATIVE || null;
+/* In the iPhone/iPad app the screen must never zoom. A pinch or a double-tap could magnify the whole app and
+   leave it stuck "zoomed in" until it was restarted. Text size is set in Settings instead. (The website keeps
+   normal browser zoom.) */
+if (NATIVE) {
+  const vp = document.querySelector('meta[name="viewport"]');
+  if (vp) vp.setAttribute("content", "width=device-width, initial-scale=1, maximum-scale=1, minimum-scale=1, user-scalable=no, viewport-fit=cover");
+  document.documentElement.classList.add("native-nozoom");
+  // iOS can still fire a pinch gesture event; cancelling it keeps the scale at 1.
+  ["gesturestart", "gesturechange"].forEach(t => document.addEventListener(t, e => e.preventDefault(), { passive: false }));
+}
 function nativeSend(m) { try { window.webkit.messageHandlers.heather.postMessage(m); } catch (e) { /* not in the app */ } }
 if (NATIVE) {
   navigator.share = data => { nativeSend({ type: "share", title: data.title || "", text: [data.text, data.url].filter(Boolean).join("\n") }); return Promise.resolve(); };
